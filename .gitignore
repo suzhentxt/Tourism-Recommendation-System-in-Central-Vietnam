@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+node_modules/
+
+# Original project source files provided outside the demo app
+*.docx
+*.pdf
+*.xlsx
+*.ipynb
