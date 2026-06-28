@@ -7,5 +7,4 @@ node_modules/
 # Original project source files provided outside the demo app
 *.docx
 *.pdf
-*.xlsx
-*.ipynb
+Central_Vietnam_Tourism_Final_Dataset.xlsx

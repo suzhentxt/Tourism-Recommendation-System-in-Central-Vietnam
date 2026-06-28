@@ -1,0 +1,1176 @@
+{
+  "metadata": {
+    "task": "Write 38 destination descriptions (150-250 words each) and run Stage 0 (TF-IDF)",
+    "method": "TfidfVectorizer(sublinear_tf=True, ngram_range=(1,2)); cosine similarity; per-feature min-max normalization",
+    "destination_count": 38,
+    "semantic_features": [
+      "beach",
+      "history",
+      "food",
+      "nature",
+      "adventure",
+      "culture",
+      "relax",
+      "photo"
+    ],
+    "word_count_min": 192,
+    "word_count_max": 220,
+    "word_count_avg": 206.26315789473685
+  },
+  "anchors": {
+    "beach": "biển bãi biển bờ cát cát trắng cát vàng tắm biển nước biển sóng vịnh cửa biển đảo ven biển hải sản lặn biển thuyền cát hoàng hôn bình minh đầm phá vịnh biển bờ biển nghỉ biển",
+    "history": "lịch sử di tích chiến tranh triều đại kinh thành thành cổ lăng tẩm hoàng cung cách mạng kháng chiến nghĩa trang tượng đài bảo tàng ký ức trận chiến đền đài cố đô",
+    "food": "ẩm thực món ngon đặc sản chợ hải sản nhà hàng quán ăn bánh bún chè nem mắm cơm hến mua sắm nếm thử địa phương quà ăn uống món Huế món quê",
+    "nature": "thiên nhiên cảnh quan hang động rừng núi sông suối thác đầm phá vườn quốc gia cây xanh sinh thái đá vôi phong cảnh biển đảo cao nguyên thung lũng",
+    "adventure": "mạo hiểm trekking leo núi khám phá hang động đi bộ đường rừng chèo thuyền lặn biển cắm trại thử thách vận động road trip vượt địa hình phiêu lưu",
+    "culture": "văn hóa di sản làng nghề tín ngưỡng lễ hội phong tục tâm linh chùa đền nhà rường thủ công cộng đồng bản làng truyền thống hoàng gia cung đình",
+    "relax": "thư giãn yên bình nghỉ dưỡng healing chậm rãi tĩnh lặng nhẹ nhàng nghỉ ngơi không gian thoáng mát bình yên đi dạo ngắm cảnh ít đông",
+    "photo": "chụp ảnh check in view đẹp góc ảnh bình minh hoàng hôn panorama cảnh quan đẹp kiến trúc màu sắc ánh sáng sống ảo khung hình nhiếp ảnh"
+  },
+  "descriptions": [
+    {
+      "place": "Phong Nha",
+      "province": "Quảng Bình",
+      "description": "Phong Nha là cửa ngõ nổi tiếng của hệ thống hang động đá vôi ở Quảng Bình, nơi thiên nhiên tạo nên sông ngầm, núi đá, rừng xanh và những khối thạch nhũ có hình dáng kỳ ảo. Du khách thường bắt đầu bằng chuyến thuyền trên sông Son, đi qua làng quê yên bình rồi tiến vào không gian mát lạnh trong lòng hang. Điểm hấp dẫn chính của Phong Nha là cảnh quan tự nhiên và cảm giác khám phá: ánh sáng phản chiếu trên mặt nước, vách đá cao, lối đi trong hang và các tuyến trekking quanh vườn quốc gia đều tạo ra trải nghiệm vừa thư giãn vừa phiêu lưu. Khu vực này cũng phù hợp cho người thích chụp ảnh, đặc biệt ở bến thuyền, cửa hang, cánh đồng ven sông và những góc nhìn có núi đá vôi phía sau. Ngoài thiên nhiên, Phong Nha còn có nhịp sống địa phương dễ chịu, quán ăn nhỏ, món gà đồi, cá sông và không khí làng quê. Đây là điểm đến cân bằng giữa nghỉ ngơi, sinh thái, mạo hiểm nhẹ và khám phá di sản tự nhiên.",
+      "word_count": 194
+    },
+    {
+      "place": "Hang Sơn Đoòng",
+      "province": "Quảng Bình",
+      "description": "Hang Sơn Đoòng là biểu tượng mạo hiểm nổi bật của Quảng Bình, được biết đến như một trong những hang động tự nhiên lớn nhất thế giới. Trải nghiệm ở đây không giống tham quan thông thường mà là hành trình thám hiểm nhiều ngày qua rừng, suối, bãi đá, dốc cao và các khoang hang khổng lồ. Điểm mạnh nhất của Sơn Đoòng là thiên nhiên nguyên sơ: mái vòm cao, sông ngầm, măng đá, hố sụt, thảm thực vật trong hang và các luồng ánh sáng tạo nên khung cảnh hiếm gặp. Với người yêu trekking, leo dốc, cắm trại và cảm giác thử thách, đây là điểm đến gần như định nghĩa cho du lịch phiêu lưu. Sơn Đoòng cũng cực kỳ hấp dẫn với nhiếp ảnh vì mỗi góc hang đều có chiều sâu, tương phản ánh sáng và tỷ lệ không gian gây choáng ngợp. Do yêu cầu thể lực, chi phí và quy định bảo tồn nghiêm ngặt, địa điểm này không dành cho mọi nhóm khách. Tuy vậy, với du khách thích thiên nhiên cực hạn, khám phá hang động và trải nghiệm độc bản, Sơn Đoòng là lựa chọn rất đáng nhớ.",
+      "word_count": 201
+    },
+    {
+      "place": "Hang Va",
+      "province": "Quảng Bình",
+      "description": "Hang Va nằm trong vùng núi đá vôi Phong Nha - Kẻ Bàng, nổi bật với hệ thống thạch nhũ, hồ nước trong hang và những khối măng đá nhỏ xếp dày như một khu vườn tự nhiên dưới lòng đất. So với các điểm tham quan dễ tiếp cận hơn, Hang Va thiên về trải nghiệm khám phá có kiểm soát: du khách thường phải đi bộ xuyên rừng, vượt địa hình đá, lội nước và sử dụng thiết bị an toàn trong một số đoạn. Vì vậy, điểm này rất phù hợp với người thích adventure, trekking và cảm giác bước vào không gian ít đông đúc. Thiên nhiên là lý do chính để đến Hang Va, từ rừng xanh bên ngoài đến cấu trúc hang động tinh tế bên trong. Cảnh quan trong hang tạo nhiều góc chụp ảnh đẹp nhờ mặt nước phản chiếu, ánh đèn thám hiểm và những cụm thạch nhũ có hình dạng khác lạ. Không khí yên tĩnh, mát lạnh và tách biệt cũng đem lại cảm giác thư giãn sau khi vượt qua các đoạn đường thử thách. Đây là lựa chọn tốt cho du khách muốn trải nghiệm hang động sâu hơn Phong Nha nhưng không quá cực hạn như Sơn Đoòng.",
+      "word_count": 211
+    },
+    {
+      "place": "Biển Nhật Lệ",
+      "province": "Quảng Bình",
+      "description": "Biển Nhật Lệ là một trong những bãi biển dễ tiếp cận nhất ở thành phố Đồng Hới, Quảng Bình, phù hợp cho du khách muốn nghỉ ngơi sau các chuyến khám phá hang động. Bãi cát dài, mặt nước xanh, sóng vừa phải và không gian thoáng khiến nơi đây lý tưởng để tắm biển, đi dạo, ngắm bình minh hoặc ngồi thư giãn vào chiều muộn. Nhật Lệ không mang cảm giác hoang sơ tuyệt đối, nhưng lại có lợi thế lớn về tiện nghi, khách sạn, quán ăn và khả năng kết hợp với lịch trình trong thành phố. Ẩm thực là điểm mạnh rõ rệt: hải sản, cháo canh, bánh lọc, cá nướng và các quán ven biển tạo nên trải nghiệm địa phương gần gũi. Với gia đình, nhóm bạn hoặc khách du lịch ngắn ngày, nơi đây có nhịp vui vừa đủ, không quá khó di chuyển. Biển Nhật Lệ cũng có nhiều góc chụp ảnh đẹp ở bờ cát, hàng dương, cầu Nhật Lệ và khu vực hoàng hôn trên cửa biển. Đây là điểm đến thiên về beach, food, relaxation và photography hơn là lịch sử hay mạo hiểm.",
+      "word_count": 197
+    },
+    {
+      "place": "Cồn cát Quang Phú",
+      "province": "Quảng Bình",
+      "description": "Cồn cát Quang Phú nằm gần Đồng Hới và tạo cảm giác khác hẳn các bãi biển quen thuộc của Quảng Bình. Thay vì mặt nước và sóng biển, điểm nhấn ở đây là những triền cát rộng, đường cong mềm, màu cát thay đổi theo ánh sáng và không gian mở rất hợp để chụp ảnh. Buổi sáng sớm hoặc chiều muộn, cồn cát có ánh vàng đẹp, ít nóng hơn và tạo nhiều góc check-in với bóng người, dấu chân, đồi cát và bầu trời rộng. Trải nghiệm phổ biến là đi bộ trên cát, trượt cát, ngắm cảnh và cảm nhận gió biển từ xa. Dù không phải điểm tắm biển, Quang Phú vẫn gợi liên tưởng đến vùng ven biển nhờ vị trí gần bờ cát và không khí khô thoáng. Đây là điểm có thiên nhiên nổi bật, phù hợp cho người thích cảnh quan lạ, hoạt động vận động nhẹ và cảm giác tự do. Không gian không quá nặng về lịch sử hay văn hóa, nhưng rất tốt cho relaxation nếu đi đúng giờ. Du khách nên chuẩn bị nước, mũ và chọn thời điểm mát để trải nghiệm thoải mái hơn.",
+      "word_count": 200
+    },
+    {
+      "place": "Vũng Chùa - Đảo Yến",
+      "province": "Quảng Bình",
+      "description": "Vũng Chùa - Đảo Yến là điểm đến ven biển phía bắc Quảng Bình, được nhiều du khách biết đến nhờ cảnh quan hài hòa giữa núi, biển, đảo nhỏ và không gian tưởng niệm trang nghiêm. Khu vực này gắn với nơi an nghỉ của Đại tướng Võ Nguyên Giáp, vì vậy yếu tố lịch sử và cảm xúc tri ân hiện diện rất rõ. Du khách thường đến để dâng hương, đi dạo chậm rãi, nhìn ra Đảo Yến ngoài khơi và cảm nhận sự yên bình của vịnh biển. Khác với bãi tắm sôi động, Vũng Chùa mang sắc thái tĩnh lặng hơn: nước biển, bờ đá, cây xanh và đường ven núi tạo nên một khung cảnh vừa trang trọng vừa thư giãn. Đây cũng là điểm chụp ảnh đẹp với góc nhìn hướng biển, đường cong bờ vịnh và nền núi phía sau. Văn hóa tâm linh, ký ức lịch sử và thiên nhiên biển hòa vào nhau, phù hợp cho gia đình, người lớn tuổi hoặc du khách muốn chuyến đi có chiều sâu. Hoạt động mạo hiểm không nổi bật, nhưng cảm giác bình yên và giá trị tưởng niệm khiến nơi này rất đáng ghé.",
+      "word_count": 202
+    },
+    {
+      "place": "Quảng Bình Quan",
+      "province": "Quảng Bình",
+      "description": "Quảng Bình Quan là một di tích kiến trúc nằm trong trung tâm Đồng Hới, gợi nhớ vai trò phòng thủ và giao thương của vùng đất Quảng Bình trong lịch sử. Công trình không quá lớn, nhưng có giá trị như một dấu mốc đô thị, nơi du khách có thể nhìn thấy lớp ký ức về lũy thành, cửa quan và những biến động của miền Trung qua nhiều thời kỳ. Điểm hấp dẫn chính là lịch sử và văn hóa, đặc biệt với người thích tham quan thành cổ, kiến trúc truyền thống và câu chuyện về vùng biên viễn xưa. Vì nằm gần các tuyến phố, chợ, quán ăn và sông Nhật Lệ, Quảng Bình Quan dễ kết hợp trong lịch trình đi bộ nhẹ nhàng ở Đồng Hới. Du khách có thể chụp ảnh với cổng thành, mảng tường rêu, đường phố xung quanh và dùng nơi này như điểm mở đầu để hiểu hơn về thành phố. Ẩm thực địa phương cũng nằm gần đó, từ cháo canh đến bánh lọc, tạo thêm yếu tố food cho chuyến ghé ngắn. Đây không phải điểm thiên nhiên hay adventure, nhưng phù hợp cho lịch trình văn hóa, lịch sử và check-in nhẹ.",
+      "word_count": 208
+    },
+    {
+      "place": "Tượng đài Mẹ Suốt",
+      "province": "Quảng Bình",
+      "description": "Tượng đài Mẹ Suốt nằm bên dòng Nhật Lệ ở Đồng Hới, là một điểm tưởng niệm giàu cảm xúc về người mẹ anh hùng đã chèo đò chở bộ đội, vũ khí và người dân qua sông trong thời chiến. Không gian quanh tượng đài không quá rộng, nhưng có sức gợi mạnh về lịch sử, lòng can đảm và ký ức chiến tranh của Quảng Bình. Du khách thường ghé để tìm hiểu câu chuyện Mẹ Suốt, chụp ảnh bên bờ sông, đi dạo trên quảng trường nhỏ và nhìn sang cầu Nhật Lệ. Vị trí trong thành phố giúp điểm này dễ kết hợp với biển Nhật Lệ, chợ Đồng Hới hoặc các quán ăn địa phương, nên trải nghiệm không bị tách biệt khỏi đời sống hiện tại. Yếu tố văn hóa nằm ở cách người dân tưởng nhớ một biểu tượng bình dị nhưng bền bỉ của miền Trung. Vào buổi chiều, ánh sáng trên sông và tượng tạo góc chụp ảnh đẹp, đồng thời mang lại cảm giác thư giãn nhẹ. Đây là điểm phù hợp cho du khách muốn thêm chiều sâu lịch sử vào hành trình, đặc biệt khi lịch trình ở Đồng Hới không có nhiều thời gian.",
+      "word_count": 207
+    },
+    {
+      "place": "Đền thờ Liễu Hạnh",
+      "province": "Quảng Bình",
+      "description": "Đền thờ Liễu Hạnh ở Quảng Bình là điểm dừng mang màu sắc tâm linh và văn hóa dân gian, gắn với tín ngưỡng thờ Mẫu của người Việt. Không gian đền thường tạo cảm giác trang nghiêm, yên bình, phù hợp với du khách muốn tìm hiểu phong tục, kiến trúc thờ tự và đời sống tín ngưỡng địa phương. Vị trí gần vùng núi và đường thiên lý cũ khiến nơi này có thêm chiều sâu lịch sử, như một điểm kết nối giữa hành trình đi qua miền Trung và câu chuyện dân gian về Thánh Mẫu Liễu Hạnh. Cảnh quan xung quanh có núi, cây xanh và khoảng không tĩnh lặng, vì vậy yếu tố thiên nhiên và relaxation cũng khá rõ. Du khách đến đây thường đi chậm, dâng hương, quan sát họa tiết trang trí, mái đền, cổng tam quan và những chi tiết kiến trúc truyền thống. Đây không phải điểm dành cho mạo hiểm hay hoạt động biển, dù vị trí gần khu vực ven biển và đèo tạo cảm giác phong cảnh rộng. Với người thích văn hóa, tâm linh, lịch sử dân gian và chụp ảnh kiến trúc, đền thờ Liễu Hạnh là điểm bổ sung tốt cho tuyến Quảng Bình phía bắc.",
+      "word_count": 213
+    },
+    {
+      "place": "Mũi Trèo",
+      "province": "Quảng Trị",
+      "description": "Mũi Trèo là một trong những điểm ngắm cảnh ven biển ấn tượng của Quảng Trị, nơi vách đất, thảm cỏ, rừng cây và mặt biển xanh mở ra một khung nhìn rất rộng. Du khách thường đến đây để đi bộ nhẹ, cắm trại, ngắm bình minh hoặc chụp ảnh trên những triền cỏ nhìn xuống bờ biển. Điểm mạnh của Mũi Trèo nằm ở thiên nhiên và photography: đường chân trời, sóng biển, bãi đá, rặng cây và màu trời thay đổi liên tục theo thời gian trong ngày. So với bãi tắm có dịch vụ đầy đủ, nơi này hoang sơ hơn, tạo cảm giác tự do nhưng cũng cần chú ý an toàn khi đứng gần mép cao hoặc đi vào ngày gió mạnh. Mũi Trèo phù hợp với nhóm trẻ, người thích check-in, picnic, trekking ngắn và không gian thư giãn ngoài trời. Yếu tố văn hóa hay lịch sử không phải trọng tâm, còn ẩm thực chủ yếu phụ thuộc vào các điểm gần đó. Tuy nhiên, nếu kết hợp với Địa đạo Vịnh Mốc, biển Cửa Tùng hoặc Cửa Việt, Mũi Trèo giúp hành trình Quảng Trị có thêm sắc thái biển, thiên nhiên và phiêu lưu nhẹ.",
+      "word_count": 206
+    },
+    {
+      "place": "Thánh địa La Vang",
+      "province": "Quảng Trị",
+      "description": "Thánh địa La Vang là điểm hành hương Công giáo nổi tiếng của Quảng Trị, mang giá trị văn hóa, tín ngưỡng và lịch sử đặc biệt. Không gian rộng, tháp chuông, quảng trường, khu vực tượng Đức Mẹ và các công trình tôn giáo tạo nên cảm giác trang nghiêm nhưng vẫn mở và yên bình. Du khách đến La Vang không chỉ để tham quan kiến trúc mà còn để hiểu một phần đời sống tâm linh của cộng đồng Công giáo Việt Nam, nhất là trong các dịp lễ lớn. Yếu tố lịch sử thể hiện qua câu chuyện hình thành thánh địa, những biến động chiến tranh và quá trình tái thiết. Với người thích chụp ảnh, La Vang có nhiều góc đẹp ở tháp, hàng cây, không gian quảng trường và ánh sáng chiều. Đây là điểm rất phù hợp cho gia đình, người lớn tuổi hoặc khách muốn một trải nghiệm chậm rãi, tĩnh lặng, không nặng vận động. Ẩm thực và mua sắm quanh khu vực chỉ là yếu tố phụ, thường gắn với các quán nhỏ và đồ lưu niệm. La Vang nổi bật nhất ở culture, history, relaxation và tâm linh.",
+      "word_count": 200
+    },
+    {
+      "place": "Sông Đakrông",
+      "province": "Quảng Trị",
+      "description": "Sông Đakrông chảy qua vùng núi phía tây Quảng Trị, tạo nên cảnh quan vừa hùng vĩ vừa mềm mại với nước sông, cầu treo, núi rừng và các bản làng ven đường Hồ Chí Minh. Điểm đến này hấp dẫn người thích thiên nhiên, phong cảnh và những chuyến đi đường dài qua miền núi. Dọc khu vực Đakrông, du khách có thể nhìn thấy sự giao thoa giữa lịch sử chiến tranh, tuyến đường chiến lược, văn hóa dân tộc Vân Kiều - Pa Kô và nhịp sống địa phương. Trải nghiệm ở đây không phải nghỉ dưỡng tiện nghi mà thiên về cảm giác khám phá: dừng xe ngắm cảnh, chụp ảnh cầu Đakrông, đi bộ quanh bờ sông, tìm hiểu bản làng hoặc tiếp tục vào các tuyến rừng núi. Cảnh quan sông núi tạo nhiều góc ảnh đẹp, đặc biệt khi mây thấp, nắng xiên hoặc dòng nước phản chiếu nền xanh. Yếu tố adventure ở mức vừa, phù hợp với du khách thích road trip, trekking nhẹ và không gian mở. Sông Đakrông cũng đem lại cảm giác yên bình vì mật độ khách thường không quá đông, giúp hành trình Quảng Trị có chiều sâu thiên nhiên và văn hóa.",
+      "word_count": 206
+    },
+    {
+      "place": "Núi Talung, núi Klu",
+      "province": "Quảng Trị",
+      "description": "Núi Talung và núi Klu đại diện cho vẻ đẹp miền núi Quảng Trị, nơi cảnh quan rừng, sườn núi, thung lũng và bản làng tạo nên cảm giác tách khỏi nhịp du lịch đông đúc. Đây là lựa chọn hợp với người thích thiên nhiên nguyên sơ, trekking, leo dốc, đi bộ đường rừng và quan sát đời sống cộng đồng vùng cao. Không gian ở Talung, Klu không thiên về dịch vụ tiện nghi mà hấp dẫn nhờ sự rộng mở của núi non, khí hậu mát hơn vùng đồng bằng và những cung đường có tính phiêu lưu. Du khách có thể chụp ảnh các lớp núi, mây, đường đèo, ruộng nương hoặc khoảnh khắc sinh hoạt của bản làng nếu được cộng đồng cho phép. Yếu tố văn hóa cũng đáng chú ý vì khu vực miền tây Quảng Trị gắn với người Vân Kiều, Pa Kô, phong tục bản địa và câu chuyện về đường Trường Sơn. Đây không phải điểm dành cho gia đình có trẻ nhỏ nếu lịch trình quá nặng, nhưng rất hợp với nhóm thích vận động, khám phá và không gian yên bình. Lịch trình nên chuẩn bị kỹ về phương tiện, thời tiết, nước uống và tôn trọng văn hóa địa phương.",
+      "word_count": 213
+    },
+    {
+      "place": "Thành cổ Quảng Trị",
+      "province": "Quảng Trị",
+      "description": "Thành cổ Quảng Trị là di tích lịch sử quan trọng bậc nhất của tỉnh, gắn với những trận chiến khốc liệt và ký ức hy sinh trong chiến tranh. Khi bước vào khuôn viên thành, du khách thường cảm nhận rõ không khí trang nghiêm qua cổng thành, tường gạch, thảm cỏ, đài tưởng niệm và không gian tưởng niệm các liệt sĩ. Điểm hấp dẫn chính không nằm ở hoạt động vui chơi mà ở chiều sâu lịch sử, cảm xúc và khả năng giúp người tham quan hiểu hơn về vùng đất Quảng Trị. Thành cổ cũng có giá trị văn hóa vì trở thành nơi giáo dục truyền thống, dâng hương và tổ chức các hoạt động tưởng niệm. Với người thích chụp ảnh, khuôn viên rộng, kiến trúc cổng thành, màu gạch cũ và ánh sáng chiều tạo các góc ảnh trầm lắng. Vị trí gần trung tâm thị xã giúp du khách dễ kết hợp với quán ăn, cà phê hoặc các điểm khác trên tuyến DMZ. Đây không phải điểm thiên nhiên hay adventure, nhưng rất phù hợp cho học sinh, gia đình, người yêu lịch sử và du khách muốn chuyến đi có ý nghĩa tưởng niệm sâu sắc.",
+      "word_count": 207
+    },
+    {
+      "place": "Địa đạo Vịnh Mốc",
+      "province": "Quảng Trị",
+      "description": "Địa đạo Vịnh Mốc là điểm đến lịch sử đặc biệt ở vùng ven biển Quảng Trị, nơi hệ thống đường hầm từng là không gian sinh sống, trú ẩn và chiến đấu của người dân trong thời chiến. Khi tham quan, du khách đi xuống các lối hầm hẹp, nhìn thấy phòng ở, giếng nước, khu sinh hoạt và những cấu trúc cho thấy sức bền của cộng đồng dưới bom đạn. Yếu tố history ở đây rất mạnh, nhưng thiên nhiên cũng hiện diện qua vị trí gần biển, rặng cây, gió mặn và cửa hầm hướng ra bờ biển. Trải nghiệm có chút adventure nhẹ vì phải đi bộ trong không gian tối, thấp và quanh co, tạo cảm giác khám phá khác với bảo tàng thông thường. Địa đạo Vịnh Mốc cũng rất đáng chụp ảnh ở lối vào, đường hầm, khu trưng bày và bãi biển gần đó, dù cần giữ thái độ tôn trọng. Đây là điểm phù hợp cho người muốn hiểu lịch sử Quảng Trị một cách trực quan, kết hợp văn hóa, ký ức chiến tranh và cảnh quan ven biển. Sau khi tham quan, du khách có thể tiếp tục tới Mũi Trèo, Cửa Tùng hoặc các làng chài để cân bằng cảm xúc chuyến đi.",
+      "word_count": 216
+    },
+    {
+      "place": "Làng cổ Bích La",
+      "province": "Quảng Trị",
+      "description": "Làng cổ Bích La là một không gian văn hóa truyền thống của Quảng Trị, nổi bật với ký ức làng quê, đình làng, lễ hội, nếp nhà và câu chuyện cộng đồng được gìn giữ qua nhiều thế hệ. Điểm đến này không ồn ào như chợ hay bãi biển, mà hợp với người muốn đi chậm để quan sát cấu trúc làng, đường xóm, cây cổ thụ, ruộng vườn và phong tục địa phương. Yếu tố culture rất mạnh vì Bích La gắn với lễ hội, sinh hoạt tín ngưỡng, truyền thống hiếu học và đời sống nông nghiệp miền Trung. Lịch sử cũng hiện diện qua những câu chuyện về làng, dòng họ, đình miếu và các biến động của vùng đất Quảng Trị. Du khách thích chụp ảnh có thể tìm thấy nhiều góc đẹp ở cổng làng, mái đình, hàng cây, sân vườn và ánh sáng sớm. Ẩm thực không phải dịch vụ nổi bật, nhưng trải nghiệm món quê, bánh trái hoặc chợ địa phương nếu có dịp sẽ làm chuyến đi gần gũi hơn. Đây là điểm thiên về thư giãn, văn hóa và lịch sử, phù hợp cho người thích du lịch cộng đồng hơn là mạo hiểm.",
+      "word_count": 206
+    },
+    {
+      "place": "Đảo Cồn Cỏ",
+      "province": "Quảng Trị",
+      "description": "Đảo Cồn Cỏ nằm ngoài khơi Quảng Trị, là điểm đến kết hợp rất rõ giữa biển đảo, thiên nhiên, lịch sử và cảm giác tách biệt. Du khách đến đảo để ngắm nước biển xanh, bãi đá, rừng cây, ngọn hải đăng, các tuyến đường nhỏ quanh đảo và không gian trong lành ít bị đô thị hóa. Cồn Cỏ có sức hút với người thích tắm biển, lặn ngắm san hô, đi bộ, đạp xe, chụp ảnh bình minh và hoàng hôn trên biển. Bên cạnh cảnh quan, đảo còn có chiều sâu lịch sử vì từng giữ vị trí quan trọng trong chiến tranh, với các điểm tưởng niệm và dấu tích liên quan đến nhiệm vụ bảo vệ biển đảo. Ẩm thực hải sản là trải nghiệm đáng chú ý, thường gắn với cá, mực, ốc và bữa ăn giản dị của cư dân hoặc dịch vụ trên đảo. Vì phải di chuyển bằng tàu, yếu tố access khó hơn đất liền, nhưng chính điều đó làm hành trình có cảm giác phiêu lưu. Cồn Cỏ phù hợp với người yêu beach, nature, photography và relaxation, đồng thời muốn thêm một lớp lịch sử biển đảo vào chuyến đi.",
+      "word_count": 203
+    },
+    {
+      "place": "Chợ phiên Cam Lộ",
+      "province": "Quảng Trị",
+      "description": "Chợ phiên Cam Lộ là điểm đến giàu màu sắc đời sống địa phương của Quảng Trị, phù hợp với du khách muốn quan sát văn hóa mua bán, ẩm thực dân dã và nhịp sinh hoạt vùng nông thôn. Không gian chợ thường hấp dẫn bởi tiếng nói cười, hàng nông sản, món ăn, gia vị, đồ thủ công, quần áo và những quầy hàng nhỏ mang cảm giác rất thật. Điểm nổi bật nhất của chợ là food và culture: du khách có thể thử món địa phương, tìm hiểu cách người dân trao đổi hàng hóa, nghe giọng nói miền Trung và chụp ảnh các mảng màu của rau củ, bánh trái, rổ rá, gánh hàng. Lịch sử của Cam Lộ cũng tạo chiều sâu vì đây từng là vùng giao thương quan trọng, nằm trên các tuyến đường kết nối đồng bằng và miền núi. Chợ không phải điểm thiên nhiên hay thư giãn tuyệt đối vì khá đông và sôi động, nhưng lại đem đến năng lượng sống rõ rệt. Đây là nơi hợp cho người thích trải nghiệm bản địa, nhiếp ảnh đường phố, khám phá ẩm thực và mua quà nhỏ. Nên đi buổi sáng để cảm nhận trọn vẹn không khí phiên chợ.",
+      "word_count": 211
+    },
+    {
+      "place": "Nghĩa trang Trường Sơn",
+      "province": "Quảng Trị",
+      "description": "Nghĩa trang Trường Sơn là một trong những không gian tưởng niệm trang trọng nhất ở Quảng Trị, nơi quy tụ phần mộ của nhiều liệt sĩ đã hy sinh trên tuyến đường Trường Sơn. Đây là điểm đến có chiều sâu lịch sử rất mạnh, phù hợp với du khách muốn hiểu hơn về chiến tranh, ký ức dân tộc và sự hy sinh của nhiều thế hệ. Không gian nghĩa trang rộng, nhiều cây xanh, các khu mộ được sắp xếp theo vùng miền, đài tưởng niệm và lối đi yên tĩnh tạo cảm giác trang nghiêm nhưng cũng bình yên. Yếu tố culture thể hiện qua nghi thức dâng hương, truyền thống uống nước nhớ nguồn và cách người Việt tưởng niệm người đã khuất. Du khách có thể chụp ảnh tổng quan kiến trúc, hàng cây, lối đi và các biểu tượng tưởng niệm, nhưng cần giữ thái độ tôn trọng. Đây không phải nơi cho hoạt động vui chơi, food hay adventure; giá trị chính nằm ở lịch sử, giáo dục và cảm xúc. Với gia đình, học sinh hoặc người quan tâm lịch sử hiện đại Việt Nam, Nghĩa trang Trường Sơn là điểm dừng quan trọng trên hành trình Quảng Trị.",
+      "word_count": 208
+    },
+    {
+      "place": "Biển Cửa Việt",
+      "province": "Quảng Trị",
+      "description": "Biển Cửa Việt là bãi biển nổi tiếng của Quảng Trị, có bờ cát rộng, không gian thoáng và vị trí thuận tiện để kết hợp với các điểm lịch sử trong tỉnh. Điểm mạnh rõ rệt nhất là beach: du khách có thể tắm biển, đi dạo trên cát, ngắm bình minh, chơi cùng gia đình hoặc nghỉ ngơi sau một ngày tham quan Thành cổ, Vịnh Mốc hay các điểm DMZ. So với những bãi biển hoang sơ hơn, Cửa Việt có nhiều dịch vụ ăn uống, nhà hàng hải sản và chỗ nghỉ, vì vậy yếu tố food cũng rất nổi bật. Hải sản tươi, món nướng, cháo cá hoặc bữa ăn ven biển tạo cảm giác gần gũi với đời sống miền biển. Cảnh quan thiên nhiên ở mức dễ chịu với sóng, gió, trời rộng và cửa biển; không quá mạo hiểm nhưng phù hợp cho relaxation. Người thích chụp ảnh có thể chọn thời điểm bình minh, hoàng hôn hoặc những khoảnh khắc thuyền cá gần bờ. Đây là điểm lý tưởng cho gia đình, nhóm bạn và du khách muốn cân bằng giữa lịch sử Quảng Trị nặng cảm xúc với một khoảng nghỉ nhẹ nhàng bên biển.",
+      "word_count": 205
+    },
+    {
+      "place": "Chợ Đông Hà",
+      "province": "Quảng Trị",
+      "description": "Chợ Đông Hà là trung tâm mua bán sầm uất của thành phố Đông Hà, phản ánh rõ nhịp sống thương mại của Quảng Trị. Đây không phải điểm thiên nhiên hay nghỉ dưỡng, nhưng rất phù hợp cho du khách thích ẩm thực, mua sắm, quan sát đời sống địa phương và tìm quà mang về. Trong chợ có nhiều loại hàng hóa, từ đặc sản, bánh kẹo, mắm, đồ khô, hải sản, nông sản đến quần áo và đồ gia dụng. Yếu tố food rất mạnh vì du khách có thể thử các món ăn bình dân, nghe người bán giới thiệu đặc sản và cảm nhận hương vị miền Trung qua những quầy nhỏ. Chợ Đông Hà cũng có giá trị văn hóa vì nằm ở đô thị từng là điểm giao thương quan trọng, kết nối các tuyến đường trong tỉnh và hướng lên cửa khẩu Lao Bảo. Không khí chợ khá đông, ồn và nhiều màu sắc, tạo cơ hội tốt cho nhiếp ảnh đường phố, chụp ảnh hàng hóa, biển hiệu và khoảnh khắc mua bán. Đây là điểm nên ghé ngắn trong lịch trình, đặc biệt nếu du khách muốn hiểu Quảng Trị qua đời sống hiện tại chứ không chỉ qua di tích chiến tranh.",
+      "word_count": 213
+    },
+    {
+      "place": "Khe Sanh",
+      "province": "Quảng Trị",
+      "description": "Khe Sanh nằm ở miền tây Quảng Trị, nổi tiếng với di tích sân bay Tà Cơn, các dấu tích chiến tranh và bối cảnh núi rừng gần biên giới. Điểm đến này rất mạnh về lịch sử vì gắn với những trận đánh lớn, hệ thống căn cứ quân sự và câu chuyện về tuyến đường chiến lược trong thời chiến. Du khách có thể tham quan khu trưng bày, hiện vật, máy bay, đường băng cũ và nhìn ra không gian cao nguyên xung quanh. Bên cạnh history, Khe Sanh cũng có thiên nhiên đáng chú ý: khí hậu mát hơn đồng bằng, đồi núi, rừng, cà phê, đường đèo và các bản làng tạo cảm giác road trip. Yếu tố adventure ở mức vừa vì hành trình thường bao gồm di chuyển xa, đi đường núi và khám phá nhiều điểm rải rác. Văn hóa địa phương thể hiện qua cộng đồng Vân Kiều, Pa Kô, chợ vùng cao và đời sống biên giới. Với người thích chụp ảnh, Khe Sanh có góc ảnh ở di tích chiến tranh, đồi núi, mây thấp và các cung đường. Đây là điểm phù hợp cho du khách yêu lịch sử hiện đại, nhưng vẫn muốn hành trình có thiên nhiên và chiều sâu vùng cao.",
+      "word_count": 216
+    },
+    {
+      "place": "Cửa khẩu Lao Bảo",
+      "province": "Quảng Trị",
+      "description": "Cửa khẩu Lao Bảo là điểm giao thương biên giới quan trọng giữa Việt Nam và Lào, nằm trên tuyến đường từ Đông Hà lên miền tây Quảng Trị. Với du khách, nơi này hấp dẫn không phải vì cảnh quan du lịch cổ điển mà vì cảm giác biên giới, thương mại và sự pha trộn văn hóa. Khu vực Lao Bảo có chợ, cửa hàng, hàng hóa nhập khẩu, đặc sản vùng cao và nhịp mua bán khá sôi động, nên yếu tố food và shopping hiện diện rõ. Lịch sử cũng đáng chú ý vì tuyến đường này liên quan đến hành lang Đông - Tây, đường 9 và nhiều câu chuyện chiến tranh, giao thương sau hòa bình. Xung quanh cửa khẩu là địa hình núi rừng, sông suối và đường đèo, tạo thêm màu sắc thiên nhiên cho hành trình. Du khách có thể chụp ảnh cột mốc, khu vực cửa khẩu, chợ biên giới và những khung cảnh đường núi, nhưng cần tuân thủ quy định an ninh. Đây không phải điểm nghỉ dưỡng hay adventure mạnh, song phù hợp với người thích tìm hiểu văn hóa biên giới, kinh tế địa phương, ẩm thực vùng cao và cảm giác đi đến rìa bản đồ du lịch quen thuộc.",
+      "word_count": 214
+    },
+    {
+      "place": "Bản Vân Kiều",
+      "province": "Quảng Trị",
+      "description": "Bản Vân Kiều ở miền tây Quảng Trị là điểm đến văn hóa cộng đồng, nơi du khách có thể tìm hiểu đời sống của người Vân Kiều qua nhà ở, nương rẫy, ẩm thực, âm nhạc, phong tục và cách cộng đồng gắn bó với núi rừng. Không gian bản làng thường yên bình, bao quanh bởi rừng, suối, đồi núi và những con đường nhỏ, vì vậy yếu tố nature và relaxation rất rõ. Điểm hấp dẫn nhất là culture: du khách có thể nghe câu chuyện địa phương, quan sát nghề thủ công, thử món ăn dân dã, tìm hiểu lễ hội hoặc các sinh hoạt cộng đồng nếu được tổ chức phù hợp. Hành trình đến bản có thể mang tính adventure nhẹ do đường xa, địa hình miền núi và nhu cầu di chuyển cẩn thận. Với người thích chụp ảnh, các góc đẹp nằm ở cảnh quan núi rừng, nếp nhà, ruộng nương, trang phục và khoảnh khắc đời thường; tuy nhiên nên xin phép trước khi chụp người dân. Đây là lựa chọn tốt cho du lịch có trách nhiệm, tránh ồn ào, tôn trọng văn hóa bản địa và muốn hiểu Quảng Trị ngoài những di tích chiến tranh quen thuộc.",
+      "word_count": 209
+    },
+    {
+      "place": "Đại Nội Huế",
+      "province": "Huế",
+      "description": "Đại Nội Huế là trung tâm di sản nổi bật nhất của cố đô, nơi hệ thống hoàng thành, cung điện, cổng thành, sân chầu, điện thờ và tường thành kể lại câu chuyện về triều Nguyễn. Điểm mạnh nhất của Đại Nội là history và culture: du khách có thể hình dung cấu trúc quyền lực, nghi lễ cung đình, kiến trúc truyền thống và đời sống hoàng gia qua từng lớp không gian. Đây cũng là điểm rất hấp dẫn với photography nhờ màu tường cổ, mái ngói, cửa son, hồ nước, cây đại thụ và những trục đường thẳng tạo chiều sâu ảnh. Vị trí trong trung tâm Huế giúp du khách dễ kết hợp với chợ Đông Ba, sông Hương, quán cà phê và ẩm thực cung đình hoặc món Huế bình dân như bún bò, bánh bèo, bánh khoái. Đại Nội phù hợp với gia đình, học sinh, người yêu văn hóa và du khách quốc tế, nhưng nên dành đủ thời gian vì khuôn viên rộng. Không gian có thể đông vào mùa cao điểm, song nếu đi sáng sớm, trải nghiệm sẽ chậm rãi và dễ cảm nhận hơn. Đây là điểm gần như bắt buộc khi muốn hiểu bản sắc Huế.",
+      "word_count": 209
+    },
+    {
+      "place": "Lăng Cô",
+      "province": "Huế",
+      "description": "Lăng Cô là vịnh biển đẹp ở phía nam Huế, nằm giữa biển, đầm, núi và cung đường dẫn về đèo Hải Vân. Điểm đến này nổi bật với bãi cát dài, nước xanh, không gian nghỉ dưỡng và cảnh quan thiên nhiên rộng mở. Du khách có thể tắm biển, đi dạo, ăn hải sản, ngắm bình minh, chụp ảnh mặt nước hoặc kết hợp với đầm Lập An và các điểm gần đèo. Lăng Cô phù hợp với người muốn relaxation vì nhịp sống chậm, nhiều khu nghỉ và cảm giác thoáng đãng hơn trung tâm thành phố. Yếu tố food cũng rất mạnh nhờ hải sản, hàu, tôm, cá và các quán ven đầm hoặc ven biển. Với người thích nhiếp ảnh, nơi đây có nhiều lớp cảnh: bờ cát, thuyền, núi xanh, mặt đầm phẳng, mây và ánh chiều. Adventure chỉ ở mức phụ, có thể xuất hiện khi du khách đi xe máy qua đèo, chèo SUP hoặc khám phá các điểm lân cận. Lăng Cô không phải điểm lịch sử chính, nhưng lại là lựa chọn lý tưởng để cân bằng hành trình Huế bằng biển, thiên nhiên và nghỉ ngơi.",
+      "word_count": 197
+    },
+    {
+      "place": "Lăng Tự Đức",
+      "province": "Huế",
+      "description": "Lăng Tự Đức là một trong những lăng tẩm có không gian thơ mộng nhất ở Huế, phản ánh gu thẩm mỹ, tâm trạng và dấu ấn văn chương của vị vua triều Nguyễn. Khu lăng không chỉ là di tích lịch sử mà còn là một cảnh quan kiến trúc hài hòa với hồ nước, rừng thông, nhà bia, điện thờ, cầu đá và lối đi uốn quanh. Điểm mạnh của Lăng Tự Đức là sự kết hợp giữa history, culture, relaxation và photography. Du khách có thể tìm hiểu nghi lễ hoàng gia, quan niệm về sinh tử, nghệ thuật kiến trúc cung đình và cách người xưa đặt công trình vào thiên nhiên. Không gian ở đây thường yên bình hơn Đại Nội, phù hợp để đi chậm, ngắm bóng cây trên mặt hồ và chụp ảnh với mái ngói, tường cổ, cổng vòm. Yếu tố thiên nhiên khá rõ nhờ cây xanh và mặt nước, dù không phải cảnh rừng núi hoang sơ. Ẩm thực có thể kết hợp ở khu vực thành phố hoặc làng hương Thủy Xuân gần đó. Đây là điểm rất hợp cho người yêu di sản, kiến trúc, chụp ảnh áo dài và cảm giác trầm lắng của Huế.",
+      "word_count": 208
+    },
+    {
+      "place": "Lăng Minh Mạng",
+      "province": "Huế",
+      "description": "Lăng Minh Mạng nằm trong không gian rộng và cân đối, thể hiện rõ tư duy quy hoạch, trật tự và tính biểu tượng của kiến trúc cung đình Huế. Khác với vẻ u buồn của Lăng Tự Đức, Lăng Minh Mạng gây ấn tượng bằng trục thần đạo, hồ nước, cầu, cổng, điện thờ và các lớp công trình đối xứng giữa cây xanh. Đây là điểm mạnh về history và culture vì du khách có thể tìm hiểu triều Nguyễn, nghi lễ lăng tẩm, mỹ thuật trang trí và quan niệm phong thủy trong kiến trúc hoàng gia. Thiên nhiên cũng là phần quan trọng của trải nghiệm: mặt hồ, bóng cây, đồi thấp và không gian thoáng làm chuyến tham quan trở nên chậm rãi, thư giãn. Với photography, Lăng Minh Mạng có nhiều góc ảnh đẹp ở cổng, cầu Trung Đạo, hồ sen, đường thẳng trung tâm và những mảng màu cổ kính. Hoạt động adventure gần như không có, nhưng đi bộ trong khuôn viên rộng vẫn tạo cảm giác khám phá nhẹ. Đây là điểm phù hợp cho du khách yêu lịch sử, kiến trúc, sự trang nghiêm và vẻ đẹp hài hòa giữa công trình nhân tạo với cảnh quan tự nhiên.",
+      "word_count": 209
+    },
+    {
+      "place": "Sông Hương",
+      "province": "Huế",
+      "description": "Sông Hương là biểu tượng mềm mại của Huế, chảy qua trung tâm thành phố và kết nối nhiều lớp lịch sử, văn hóa, thiên nhiên và đời sống thường ngày. Du khách có thể đi thuyền rồng, nghe ca Huế, ngắm cầu Trường Tiền, dạo bờ sông, chụp ảnh hoàng hôn hoặc kết hợp với chùa Thiên Mụ, Đại Nội và các khu phố ẩm thực. Điểm mạnh của Sông Hương là relaxation và culture: dòng nước chậm, hàng cây, ánh đèn đêm và âm nhạc truyền thống tạo nên cảm giác rất Huế. Lịch sử cũng hiện diện qua các công trình ven sông, thơ ca, ký ức cố đô và vai trò của dòng sông trong đời sống cung đình lẫn dân gian. Yếu tố nature không phải hoang sơ, nhưng cảnh quan sông nước, bầu trời, cây xanh và núi xa đem lại sự cân bằng dễ chịu. Food cũng dễ kết hợp vì hai bên bờ có chợ, quán bún bò, bánh bèo, chè, cà phê và nhà hàng. Với người thích chụp ảnh, Sông Hương có nhiều khoảnh khắc đẹp từ bình minh đến đêm. Đây là điểm không thể thiếu nếu muốn cảm nhận nhịp sống chậm và chất thơ của Huế.",
+      "word_count": 209
+    },
+    {
+      "place": "Chợ Đông Ba",
+      "province": "Huế",
+      "description": "Chợ Đông Ba là khu chợ nổi tiếng nhất của Huế, nằm gần sông Hương và phản ánh rõ đời sống ẩm thực, mua sắm, văn hóa của cố đô. Đây là điểm đến rất mạnh về food: du khách có thể tìm thấy bún bò Huế, bánh bèo, bánh nậm, bánh lọc, chè, mắm, mè xửng, tôm chua và nhiều món ăn bình dân khác. Chợ cũng là nơi tốt để mua quà, quan sát cách người Huế giao tiếp, trả giá, bày hàng và giữ nhịp sinh hoạt truyền thống giữa trung tâm đô thị. Yếu tố culture thể hiện qua sản phẩm địa phương, giọng nói, thói quen ăn uống và mối liên hệ lâu đời giữa chợ với thành phố. Lịch sử của Chợ Đông Ba cũng đáng chú ý vì đây là một biểu tượng thương mại gắn với Huế qua nhiều thế hệ. Không gian chợ đông, nhiều màu sắc, mùi vị và chuyển động, rất hợp với photography đường phố, nhưng không phải nơi thư giãn yên tĩnh. Du khách nên đi khi còn đói, chuẩn bị tiền mặt và sẵn sàng thử nhiều món nhỏ. Đây là điểm hoàn hảo để hiểu Huế qua hương vị và đời sống thường ngày.",
+      "word_count": 209
+    },
+    {
+      "place": "Núi Ngự Bình",
+      "province": "Huế",
+      "description": "Núi Ngự Bình là ngọn núi gắn liền với hình ảnh phong thủy và thơ ca của Huế, thường được nhắc cùng Sông Hương như một cặp biểu tượng của cố đô. Từ khu vực núi, du khách có thể cảm nhận không gian xanh, đường dốc nhẹ, cây cối và những góc nhìn về thành phố, dòng sông hoặc vùng đồi xung quanh. Điểm mạnh của Núi Ngự Bình là nature, relaxation, culture và history ở mức vừa phải. Đây không phải ngọn núi dành cho trekking nặng, nhưng phù hợp để đi bộ, hít thở, ngắm cảnh và tìm một khoảng lặng ngoài trung tâm. Yếu tố văn hóa đến từ vai trò biểu tượng của núi trong quy hoạch kinh thành, trong thơ văn và trong ký ức người Huế. Với người thích chụp ảnh, khung cảnh từ các điểm cao, ánh chiều, tán cây và đường lên núi tạo ra nhiều góc ảnh nhẹ nhàng. Ẩm thực có thể kết hợp ở các khu dân cư hoặc quán nhỏ gần đó, nhưng không phải trọng tâm. Núi Ngự Bình hợp với du khách muốn hiểu Huế bằng cảnh quan biểu tượng, không gian yên bình và cảm giác nhìn thành phố từ một khoảng cách trầm tĩnh.",
+      "word_count": 211
+    },
+    {
+      "place": "Đồi Vọng Cảnh",
+      "province": "Huế",
+      "description": "Đồi Vọng Cảnh là điểm ngắm cảnh nổi tiếng ở Huế, nơi du khách có thể nhìn xuống sông Hương, rừng thông, những khúc uốn của dòng nước và vùng lăng tẩm phía xa. Không gian ở đây không quá rộng nhưng rất giàu cảm xúc, đặc biệt vào sáng sớm hoặc chiều muộn khi ánh sáng phủ lên mặt sông. Điểm mạnh nhất của Đồi Vọng Cảnh là photography, nature và relaxation: các góc nhìn cao, cây thông, đường mòn nhỏ và màu trời tạo nên khung cảnh thơ mộng, phù hợp để chụp ảnh, picnic nhẹ hoặc ngồi yên ngắm cảnh. Yếu tố culture và history nằm ở vị trí gần các lăng vua, trong mối liên hệ với cảnh quan cố đô và cách người Huế thưởng ngoạn sông núi. Đây không phải điểm mạo hiểm, dù có thể đi bộ nhẹ trên đồi và khám phá các lối nhỏ. Du khách nên giữ vệ sinh, tránh gây ồn và chọn thời điểm mát để có trải nghiệm tốt hơn. Đồi Vọng Cảnh rất hợp cho người muốn một điểm dừng ngắn nhưng đẹp, giúp lịch trình Huế bớt nặng di tích và thêm cảm giác thư giãn.",
+      "word_count": 201
+    },
+    {
+      "place": "Làng nón Phú Cam",
+      "province": "Huế",
+      "description": "Làng nón Phú Cam là điểm đến văn hóa thủ công ở Huế, nơi du khách có thể tìm hiểu quá trình làm nón lá, một biểu tượng gần gũi của phụ nữ Việt Nam và đặc biệt gắn với hình ảnh áo dài xứ Huế. Điểm mạnh nhất của làng là culture: từ khâu chọn lá, phơi, là, chằm nón đến trang trí hoa văn đều cho thấy sự khéo léo, kiên nhẫn và thẩm mỹ truyền thống. Du khách có thể quan sát nghệ nhân làm việc, trò chuyện về nghề, mua nón làm quà hoặc chụp ảnh với những chiếc nón xếp thành hình rất đẹp. Lịch sử làng nghề và đời sống cộng đồng tạo thêm chiều sâu cho trải nghiệm, dù đây không phải di tích hoành tráng. Không gian thường yên bình, phù hợp với nhịp đi chậm và tìm hiểu một lát cắt đời sống Huế. Yếu tố food có thể kết hợp với các món nhỏ quanh khu dân cư hoặc tuyến tham quan gần trung tâm. Với photography, làng nón có màu lá trắng ngà, khung tre, bàn tay nghệ nhân và ánh sáng trong nhà rất đẹp. Đây là điểm phù hợp cho du khách thích văn hóa, thủ công, quà lưu niệm và trải nghiệm địa phương nhẹ nhàng.",
+      "word_count": 220
+    },
+    {
+      "place": "Làng hương Thủy Xuân",
+      "province": "Huế",
+      "description": "Làng hương Thủy Xuân là một trong những điểm check-in rực rỡ nhất ở Huế, nổi bật với những bó hương nhiều màu được xòe tròn trước các cửa hàng thủ công. Điểm mạnh dễ thấy là photography: màu đỏ, vàng, tím, xanh của hương tạo nền ảnh sống động, rất hợp với áo dài, nón lá và các góc chụp gần lăng Tự Đức hoặc đồi Vọng Cảnh. Tuy nhiên, Thủy Xuân không chỉ là nơi chụp ảnh; đây còn là làng nghề văn hóa, nơi du khách có thể tìm hiểu cách làm hương, chọn nguyên liệu thơm, se hương và vai trò của hương trong đời sống tín ngưỡng Việt Nam. Yếu tố culture vì thế rất rõ, gắn với thờ cúng, lễ Tết, chùa chiền và phong tục gia đình. Không gian làng thường nhộn nhịp hơn các điểm tĩnh lặng, nhưng vẫn dễ tham quan, mua quà và trò chuyện với người bán. Ẩm thực không phải trọng tâm, dù có thể kết hợp với quán nước hoặc món Huế gần đó. Đây là điểm phù hợp cho du khách thích làng nghề, màu sắc, check-in và trải nghiệm thủ công ngắn trong lịch trình Huế.",
+      "word_count": 203
+    },
+    {
+      "place": "Nhà Vườn An Hiên",
+      "province": "Huế",
+      "description": "Nhà Vườn An Hiên là một không gian nhà vườn tiêu biểu của Huế, nằm bên vùng Kim Long gần sông Hương, nơi kiến trúc nhà rường, sân vườn, cây trái và nếp sống thanh nhã hòa vào nhau. Điểm đến này rất mạnh về relaxation, culture và photography. Du khách bước qua cổng, đi dưới hàng cây, nhìn hồ nước, vườn cây và ngôi nhà gỗ truyền thống để cảm nhận nhịp sống chậm của tầng lớp nhà vườn Huế xưa. Lịch sử của An Hiên gắn với các gia đình quyền quý và văn hóa cư trú của cố đô, nên mỗi chi tiết như bình phong, bàn thờ, gian nhà, đồ gỗ đều có câu chuyện. Thiên nhiên ở đây không hoang sơ nhưng rất tinh tế: cây xanh, bóng mát, hương hoa và tiếng chim tạo cảm giác nghỉ ngơi sâu. Với người thích chụp ảnh, An Hiên có ánh sáng dịu, khung cửa gỗ, lối đi, mái ngói và vườn cây rất đẹp. Đây không phải điểm mạo hiểm hay sôi động, mà hợp với du khách yêu kiến trúc, văn hóa, không gian yên bình và muốn hiểu một mặt rất riêng của Huế.",
+      "word_count": 200
+    },
+    {
+      "place": "Chùa Thiên Mụ",
+      "province": "Huế",
+      "description": "Chùa Thiên Mụ là ngôi chùa biểu tượng của Huế, nằm trên đồi Hà Khê bên bờ sông Hương, nổi bật với tháp Phước Duyên, sân chùa, tiếng chuông và khung cảnh sông nước phía trước. Điểm mạnh của chùa là culture, history, relaxation và photography. Du khách đến đây để tìm hiểu Phật giáo, kiến trúc chùa Huế, các câu chuyện lịch sử gắn với triều Nguyễn và vai trò của ngôi chùa trong đời sống tinh thần của người dân. Không gian chùa có cây xanh, gió sông và nhịp bước chậm, tạo cảm giác tĩnh lặng, rất hợp để nghỉ tâm trí sau khi tham quan Đại Nội hoặc các lăng tẩm. Góc chụp ảnh nổi bật gồm tháp chùa, cổng tam quan, sân gạch, bờ sông, thuyền rồng và ánh chiều trên sông Hương. Ẩm thực không phải trọng tâm tại chùa, nhưng có thể kết hợp với các quán nhỏ hoặc tuyến Kim Long gần đó. Đây là điểm phù hợp cho gia đình, người yêu văn hóa tâm linh và du khách muốn cảm nhận chất Huế thanh bình, cổ kính, không cần vận động nhiều.",
+      "word_count": 192
+    },
+    {
+      "place": "Đầm Chuồn",
+      "province": "Huế",
+      "description": "Đầm Chuồn là một phần của hệ đầm phá Tam Giang ở Huế, nổi bật với mặt nước rộng, nhà chồ, thuyền nhỏ, bình minh, hoàng hôn và đời sống đánh bắt của cư dân vùng phá. Đây là điểm rất mạnh về nature, food, relaxation và photography. Du khách thường đến sáng sớm để chụp mặt trời lên trên mặt nước, ngắm người dân thả lưới, đi thuyền hoặc thưởng thức hải sản, đặc biệt là các món cá, tôm, cua, bánh khoái cá kình và đặc sản đầm phá theo mùa. Không gian Đầm Chuồn mang cảm giác chậm, thoáng và bình dị, khác với vẻ cung đình trong trung tâm Huế. Yếu tố culture thể hiện qua nghề chài lưới, nhà chồ, chợ sớm và nhịp sống cộng đồng ven đầm. Dù liên quan đến nước, nơi này không phải bãi biển tắm biển; sức hút nằm ở đầm phá, sinh thái và ẩm thực địa phương. Adventure chỉ ở mức nhẹ nếu du khách đi thuyền hoặc khám phá các lối ven phá. Với người thích ảnh phong cảnh, Đầm Chuồn có ánh sáng rất đẹp, nhiều lớp phản chiếu và cảm giác mênh mông.",
+      "word_count": 199
+    },
+    {
+      "place": "Vườn Quốc gia Bạch Mã",
+      "province": "Huế",
+      "description": "Vườn Quốc gia Bạch Mã là điểm thiên nhiên nổi bật của Huế, nằm trên dãy núi có rừng xanh, khí hậu mát, thác nước, suối, đường mòn và nhiều điểm quan sát cao. Đây là lựa chọn rất hợp với người thích nature, trekking, adventure và không gian nghỉ ngơi giữa rừng. Du khách có thể đi bộ đến Hải Vọng Đài để ngắm toàn cảnh núi, đầm phá, biển xa; khám phá thác Đỗ Quyên, Ngũ Hồ hoặc các tuyến rừng tùy thể lực và thời tiết. Bạch Mã có hệ sinh thái phong phú, tiếng chim, sương mù và không khí trong lành, đem lại cảm giác healing rõ rệt cho người muốn rời thành phố. Với photography, nơi đây có nhiều góc ảnh đẹp từ rừng ẩm, thác, suối đá, mây núi đến panorama trên cao. Yếu tố lịch sử và văn hóa có mặt ở dấu tích các biệt thự cũ và câu chuyện nghỉ dưỡng thời trước, nhưng không phải trọng tâm. Địa điểm này cần chuẩn bị giày, nước, áo mưa và kiểm tra thời tiết. Bạch Mã phù hợp cho nhóm thích vận động, thiên nhiên và trải nghiệm sâu hơn một ngày tham quan thông thường.",
+      "word_count": 205
+    }
+  ],
+  "tfidf_scores": [
+    {
+      "place": "Phong Nha",
+      "province": "Quảng Bình",
+      "beach": 0.162,
+      "history": 0.015,
+      "food": 0.377,
+      "nature": 1.0,
+      "adventure": 0.647,
+      "culture": 0.259,
+      "relax": 0.562,
+      "photo": 0.49
+    },
+    {
+      "place": "Hang Sơn Đoòng",
+      "province": "Quảng Bình",
+      "beach": 0.035,
+      "history": 0.124,
+      "food": 0.061,
+      "nature": 0.466,
+      "adventure": 1.0,
+      "culture": 0.007,
+      "relax": 0.022,
+      "photo": 0.485
+    },
+    {
+      "place": "Hang Va",
+      "province": "Quảng Bình",
+      "beach": 0.032,
+      "history": 0.0,
+      "food": 0.045,
+      "nature": 0.616,
+      "adventure": 0.839,
+      "culture": 0.031,
+      "relax": 0.501,
+      "photo": 0.242
+    },
+    {
+      "place": "Biển Nhật Lệ",
+      "province": "Quảng Bình",
+      "beach": 0.791,
+      "history": 0.155,
+      "food": 0.394,
+      "nature": 0.189,
+      "adventure": 0.375,
+      "culture": 0.108,
+      "relax": 0.802,
+      "photo": 0.445
+    },
+    {
+      "place": "Cồn cát Quang Phú",
+      "province": "Quảng Bình",
+      "beach": 0.627,
+      "history": 0.022,
+      "food": 0.0,
+      "nature": 0.135,
+      "adventure": 0.218,
+      "culture": 0.03,
+      "relax": 0.413,
+      "photo": 0.778
+    },
+    {
+      "place": "Vũng Chùa - Đảo Yến",
+      "province": "Quảng Bình",
+      "beach": 0.659,
+      "history": 0.241,
+      "food": 0.0,
+      "nature": 0.498,
+      "adventure": 0.228,
+      "culture": 0.235,
+      "relax": 1.0,
+      "photo": 0.255
+    },
+    {
+      "place": "Quảng Bình Quan",
+      "province": "Quảng Bình",
+      "beach": 0.032,
+      "history": 0.479,
+      "food": 0.296,
+      "nature": 0.072,
+      "adventure": 0.082,
+      "culture": 0.258,
+      "relax": 0.235,
+      "photo": 0.698
+    },
+    {
+      "place": "Tượng đài Mẹ Suốt",
+      "province": "Quảng Bình",
+      "beach": 0.083,
+      "history": 0.709,
+      "food": 0.206,
+      "nature": 0.048,
+      "adventure": 0.096,
+      "culture": 0.057,
+      "relax": 0.332,
+      "photo": 0.233
+    },
+    {
+      "place": "Đền thờ Liễu Hạnh",
+      "province": "Quảng Bình",
+      "beach": 0.123,
+      "history": 0.258,
+      "food": 0.05,
+      "nature": 0.291,
+      "adventure": 0.184,
+      "culture": 0.77,
+      "relax": 0.407,
+      "photo": 0.734
+    },
+    {
+      "place": "Mũi Trèo",
+      "province": "Quảng Trị",
+      "beach": 0.474,
+      "history": 0.049,
+      "food": 0.061,
+      "nature": 0.254,
+      "adventure": 0.448,
+      "culture": 0.056,
+      "relax": 0.354,
+      "photo": 0.617
+    },
+    {
+      "place": "Thánh địa La Vang",
+      "province": "Quảng Trị",
+      "beach": 0.007,
+      "history": 0.268,
+      "food": 0.288,
+      "nature": 0.05,
+      "adventure": 0.187,
+      "culture": 0.56,
+      "relax": 0.608,
+      "photo": 0.506
+    },
+    {
+      "place": "Sông Đakrông",
+      "province": "Quảng Trị",
+      "beach": 0.12,
+      "history": 0.184,
+      "food": 0.078,
+      "nature": 0.412,
+      "adventure": 0.434,
+      "culture": 0.305,
+      "relax": 0.569,
+      "photo": 0.396
+    },
+    {
+      "place": "Núi Talung, núi Klu",
+      "province": "Quảng Trị",
+      "beach": 0.029,
+      "history": 0.076,
+      "food": 0.119,
+      "nature": 0.482,
+      "adventure": 0.732,
+      "culture": 0.569,
+      "relax": 0.257,
+      "photo": 0.04
+    },
+    {
+      "place": "Thành cổ Quảng Trị",
+      "province": "Quảng Trị",
+      "beach": 0.0,
+      "history": 1.0,
+      "food": 0.108,
+      "nature": 0.103,
+      "adventure": 0.025,
+      "culture": 0.164,
+      "relax": 0.0,
+      "photo": 0.569
+    },
+    {
+      "place": "Địa đạo Vịnh Mốc",
+      "province": "Quảng Trị",
+      "beach": 0.409,
+      "history": 0.535,
+      "food": 0.046,
+      "nature": 0.203,
+      "adventure": 0.184,
+      "culture": 0.187,
+      "relax": 0.07,
+      "photo": 0.0
+    },
+    {
+      "place": "Làng cổ Bích La",
+      "province": "Quảng Trị",
+      "beach": 0.087,
+      "history": 0.205,
+      "food": 0.49,
+      "nature": 0.169,
+      "adventure": 0.154,
+      "culture": 1.0,
+      "relax": 0.168,
+      "photo": 0.225
+    },
+    {
+      "place": "Đảo Cồn Cỏ",
+      "province": "Quảng Trị",
+      "beach": 0.643,
+      "history": 0.333,
+      "food": 0.211,
+      "nature": 0.432,
+      "adventure": 0.292,
+      "culture": 0.076,
+      "relax": 0.178,
+      "photo": 0.582
+    },
+    {
+      "place": "Chợ phiên Cam Lộ",
+      "province": "Quảng Trị",
+      "beach": 0.027,
+      "history": 0.051,
+      "food": 0.619,
+      "nature": 0.11,
+      "adventure": 0.165,
+      "culture": 0.218,
+      "relax": 0.167,
+      "photo": 0.526
+    },
+    {
+      "place": "Nghĩa trang Trường Sơn",
+      "province": "Quảng Trị",
+      "beach": 0.016,
+      "history": 0.818,
+      "food": 0.069,
+      "nature": 0.175,
+      "adventure": 0.025,
+      "culture": 0.103,
+      "relax": 0.279,
+      "photo": 0.07
+    },
+    {
+      "place": "Biển Cửa Việt",
+      "province": "Quảng Trị",
+      "beach": 1.0,
+      "history": 0.208,
+      "food": 0.531,
+      "nature": 0.147,
+      "adventure": 0.168,
+      "culture": 0.135,
+      "relax": 0.83,
+      "photo": 0.768
+    },
+    {
+      "place": "Chợ Đông Hà",
+      "province": "Quảng Trị",
+      "beach": 0.162,
+      "history": 0.375,
+      "food": 0.919,
+      "nature": 0.064,
+      "adventure": 0.062,
+      "culture": 0.177,
+      "relax": 0.301,
+      "photo": 0.511
+    },
+    {
+      "place": "Khe Sanh",
+      "province": "Quảng Trị",
+      "beach": 0.013,
+      "history": 0.668,
+      "food": 0.074,
+      "nature": 0.296,
+      "adventure": 0.331,
+      "culture": 0.321,
+      "relax": 0.049,
+      "photo": 0.041
+    },
+    {
+      "place": "Cửa khẩu Lao Bảo",
+      "province": "Quảng Trị",
+      "beach": 0.076,
+      "history": 0.309,
+      "food": 0.325,
+      "nature": 0.289,
+      "adventure": 0.183,
+      "culture": 0.122,
+      "relax": 0.29,
+      "photo": 0.343
+    },
+    {
+      "place": "Bản Vân Kiều",
+      "province": "Quảng Trị",
+      "beach": 0.006,
+      "history": 0.345,
+      "food": 0.292,
+      "nature": 0.2,
+      "adventure": 0.224,
+      "culture": 0.866,
+      "relax": 0.143,
+      "photo": 0.187
+    },
+    {
+      "place": "Đại Nội Huế",
+      "province": "Huế",
+      "beach": 0.077,
+      "history": 0.489,
+      "food": 0.395,
+      "nature": 0.141,
+      "adventure": 0.026,
+      "culture": 0.65,
+      "relax": 0.306,
+      "photo": 0.476
+    },
+    {
+      "place": "Lăng Cô",
+      "province": "Huế",
+      "beach": 0.853,
+      "history": 0.186,
+      "food": 0.296,
+      "nature": 0.317,
+      "adventure": 0.243,
+      "culture": 0.061,
+      "relax": 0.735,
+      "photo": 0.59
+    },
+    {
+      "place": "Lăng Tự Đức",
+      "province": "Huế",
+      "beach": 0.056,
+      "history": 0.586,
+      "food": 0.152,
+      "nature": 0.339,
+      "adventure": 0.044,
+      "culture": 0.446,
+      "relax": 0.252,
+      "photo": 0.605
+    },
+    {
+      "place": "Lăng Minh Mạng",
+      "province": "Huế",
+      "beach": 0.078,
+      "history": 0.628,
+      "food": 0.021,
+      "nature": 0.206,
+      "adventure": 0.122,
+      "culture": 0.275,
+      "relax": 0.499,
+      "photo": 0.896
+    },
+    {
+      "place": "Sông Hương",
+      "province": "Huế",
+      "beach": 0.225,
+      "history": 0.425,
+      "food": 0.421,
+      "nature": 0.216,
+      "adventure": 0.037,
+      "culture": 0.326,
+      "relax": 0.182,
+      "photo": 0.649
+    },
+    {
+      "place": "Chợ Đông Ba",
+      "province": "Huế",
+      "beach": 0.021,
+      "history": 0.252,
+      "food": 1.0,
+      "nature": 0.047,
+      "adventure": 0.066,
+      "culture": 0.12,
+      "relax": 0.452,
+      "photo": 0.093
+    },
+    {
+      "place": "Núi Ngự Bình",
+      "province": "Huế",
+      "beach": 0.015,
+      "history": 0.509,
+      "food": 0.116,
+      "nature": 0.215,
+      "adventure": 0.165,
+      "culture": 0.064,
+      "relax": 0.619,
+      "photo": 0.418
+    },
+    {
+      "place": "Đồi Vọng Cảnh",
+      "province": "Huế",
+      "beach": 0.023,
+      "history": 0.42,
+      "food": 0.072,
+      "nature": 0.222,
+      "adventure": 0.234,
+      "culture": 0.0,
+      "relax": 0.523,
+      "photo": 0.467
+    },
+    {
+      "place": "Làng nón Phú Cam",
+      "province": "Huế",
+      "beach": 0.051,
+      "history": 0.204,
+      "food": 0.295,
+      "nature": 0.0,
+      "adventure": 0.077,
+      "culture": 0.675,
+      "relax": 0.313,
+      "photo": 0.519
+    },
+    {
+      "place": "Làng hương Thủy Xuân",
+      "province": "Huế",
+      "beach": 0.068,
+      "history": 0.071,
+      "food": 0.332,
+      "nature": 0.123,
+      "adventure": 0.0,
+      "culture": 0.866,
+      "relax": 0.177,
+      "photo": 1.0
+    },
+    {
+      "place": "Nhà Vườn An Hiên",
+      "province": "Huế",
+      "beach": 0.054,
+      "history": 0.136,
+      "food": 0.149,
+      "nature": 0.278,
+      "adventure": 0.098,
+      "culture": 0.384,
+      "relax": 0.437,
+      "photo": 0.611
+    },
+    {
+      "place": "Chùa Thiên Mụ",
+      "province": "Huế",
+      "beach": 0.113,
+      "history": 0.33,
+      "food": 0.124,
+      "nature": 0.179,
+      "adventure": 0.123,
+      "culture": 0.336,
+      "relax": 0.322,
+      "photo": 0.348
+    },
+    {
+      "place": "Đầm Chuồn",
+      "province": "Huế",
+      "beach": 0.652,
+      "history": 0.05,
+      "food": 0.513,
+      "nature": 0.47,
+      "adventure": 0.199,
+      "culture": 0.344,
+      "relax": 0.227,
+      "photo": 0.859
+    },
+    {
+      "place": "Vườn Quốc gia Bạch Mã",
+      "province": "Huế",
+      "beach": 0.195,
+      "history": 0.173,
+      "food": 0.081,
+      "nature": 0.893,
+      "adventure": 0.364,
+      "culture": 0.062,
+      "relax": 0.566,
+      "photo": 0.224
+    }
+  ],
+  "raw_cosine": [
+    {
+      "place": "Phong Nha",
+      "province": "Quảng Bình",
+      "beach": 0.026846,
+      "history": 0.002694,
+      "food": 0.044282,
+      "nature": 0.148639,
+      "adventure": 0.088506,
+      "culture": 0.037479,
+      "relax": 0.056885,
+      "photo": 0.039717
+    },
+    {
+      "place": "Hang Sơn Đoòng",
+      "province": "Quảng Bình",
+      "beach": 0.005858,
+      "history": 0.014332,
+      "food": 0.007157,
+      "nature": 0.070106,
+      "adventure": 0.135069,
+      "culture": 0.00408,
+      "relax": 0.007847,
+      "photo": 0.039456
+    },
+    {
+      "place": "Hang Va",
+      "province": "Quảng Bình",
+      "beach": 0.005255,
+      "history": 0.001146,
+      "food": 0.005271,
+      "nature": 0.09222,
+      "adventure": 0.113831,
+      "culture": 0.00719,
+      "relax": 0.051393,
+      "photo": 0.027521
+    },
+    {
+      "place": "Biển Nhật Lệ",
+      "province": "Quảng Bình",
+      "beach": 0.130774,
+      "history": 0.017665,
+      "food": 0.046255,
+      "nature": 0.029541,
+      "adventure": 0.052518,
+      "culture": 0.017411,
+      "relax": 0.078778,
+      "photo": 0.037486
+    },
+    {
+      "place": "Cồn cát Quang Phú",
+      "province": "Quảng Bình",
+      "beach": 0.10374,
+      "history": 0.003452,
+      "food": 0.0,
+      "nature": 0.021537,
+      "adventure": 0.031782,
+      "culture": 0.007051,
+      "relax": 0.043424,
+      "photo": 0.053911
+    },
+    {
+      "place": "Vũng Chùa - Đảo Yến",
+      "province": "Quảng Bình",
+      "beach": 0.108937,
+      "history": 0.026748,
+      "food": 0.0,
+      "nature": 0.074908,
+      "adventure": 0.033121,
+      "culture": 0.034286,
+      "relax": 0.096722,
+      "photo": 0.028141
+    },
+    {
+      "place": "Quảng Bình Quan",
+      "province": "Quảng Bình",
+      "beach": 0.005317,
+      "history": 0.052074,
+      "food": 0.034748,
+      "nature": 0.012345,
+      "adventure": 0.013941,
+      "culture": 0.037351,
+      "relax": 0.027264,
+      "photo": 0.049931
+    },
+    {
+      "place": "Tượng đài Mẹ Suốt",
+      "province": "Quảng Bình",
+      "beach": 0.013662,
+      "history": 0.076514,
+      "food": 0.024201,
+      "nature": 0.008737,
+      "adventure": 0.015702,
+      "culture": 0.010664,
+      "relax": 0.036025,
+      "photo": 0.027061
+    },
+    {
+      "place": "Đền thờ Liễu Hạnh",
+      "province": "Quảng Bình",
+      "beach": 0.020349,
+      "history": 0.028537,
+      "food": 0.005908,
+      "nature": 0.044466,
+      "adventure": 0.027305,
+      "culture": 0.105426,
+      "relax": 0.042875,
+      "photo": 0.051732
+    },
+    {
+      "place": "Mũi Trèo",
+      "province": "Quảng Trị",
+      "beach": 0.078462,
+      "history": 0.006365,
+      "food": 0.007143,
+      "nature": 0.039013,
+      "adventure": 0.062189,
+      "culture": 0.010492,
+      "relax": 0.038009,
+      "photo": 0.045973
+    },
+    {
+      "place": "Thánh địa La Vang",
+      "province": "Quảng Trị",
+      "beach": 0.001089,
+      "history": 0.029624,
+      "food": 0.033841,
+      "nature": 0.009104,
+      "adventure": 0.027736,
+      "culture": 0.077472,
+      "relax": 0.061082,
+      "photo": 0.040508
+    },
+    {
+      "place": "Sông Đakrông",
+      "province": "Quảng Trị",
+      "beach": 0.019913,
+      "history": 0.02072,
+      "food": 0.00918,
+      "nature": 0.062171,
+      "adventure": 0.060288,
+      "culture": 0.04365,
+      "relax": 0.057554,
+      "photo": 0.035109
+    },
+    {
+      "place": "Núi Talung, núi Klu",
+      "province": "Quảng Trị",
+      "beach": 0.004844,
+      "history": 0.009279,
+      "food": 0.013955,
+      "nature": 0.072491,
+      "adventure": 0.099746,
+      "culture": 0.078685,
+      "relax": 0.029245,
+      "photo": 0.017583
+    },
+    {
+      "place": "Thành cổ Quảng Trị",
+      "province": "Quảng Trị",
+      "beach": 0.0,
+      "history": 0.107474,
+      "food": 0.012676,
+      "nature": 0.016822,
+      "adventure": 0.006316,
+      "culture": 0.024826,
+      "relax": 0.005869,
+      "photo": 0.043582
+    },
+    {
+      "place": "Địa đạo Vịnh Mốc",
+      "province": "Quảng Trị",
+      "beach": 0.067713,
+      "history": 0.058033,
+      "food": 0.005416,
+      "nature": 0.03156,
+      "adventure": 0.027383,
+      "culture": 0.027901,
+      "relax": 0.012221,
+      "photo": 0.015599
+    },
+    {
+      "place": "Làng cổ Bích La",
+      "province": "Quảng Trị",
+      "beach": 0.014444,
+      "history": 0.022906,
+      "food": 0.057615,
+      "nature": 0.026464,
+      "adventure": 0.023415,
+      "culture": 0.135911,
+      "relax": 0.021145,
+      "photo": 0.026653
+    },
+    {
+      "place": "Đảo Cồn Cỏ",
+      "province": "Quảng Trị",
+      "beach": 0.106301,
+      "history": 0.036529,
+      "food": 0.024839,
+      "nature": 0.065136,
+      "adventure": 0.041653,
+      "culture": 0.013233,
+      "relax": 0.022029,
+      "photo": 0.04424
+    },
+    {
+      "place": "Chợ phiên Cam Lộ",
+      "province": "Quảng Trị",
+      "beach": 0.004468,
+      "history": 0.006589,
+      "food": 0.072749,
+      "nature": 0.017895,
+      "adventure": 0.02483,
+      "culture": 0.032004,
+      "relax": 0.021038,
+      "photo": 0.041497
+    },
+    {
+      "place": "Nghĩa trang Trường Sơn",
+      "province": "Quảng Trị",
+      "beach": 0.00268,
+      "history": 0.088165,
+      "food": 0.008137,
+      "nature": 0.027344,
+      "adventure": 0.006413,
+      "culture": 0.016829,
+      "relax": 0.031224,
+      "photo": 0.019054
+    },
+    {
+      "place": "Biển Cửa Việt",
+      "province": "Quảng Trị",
+      "beach": 0.165392,
+      "history": 0.023219,
+      "food": 0.062357,
+      "nature": 0.02331,
+      "adventure": 0.025288,
+      "culture": 0.020965,
+      "relax": 0.081274,
+      "photo": 0.053393
+    },
+    {
+      "place": "Chợ Đông Hà",
+      "province": "Quảng Trị",
+      "beach": 0.026749,
+      "history": 0.041022,
+      "food": 0.107962,
+      "nature": 0.011039,
+      "adventure": 0.011297,
+      "culture": 0.02665,
+      "relax": 0.033171,
+      "photo": 0.040736
+    },
+    {
+      "place": "Khe Sanh",
+      "province": "Quảng Trị",
+      "beach": 0.002072,
+      "history": 0.072144,
+      "food": 0.008694,
+      "nature": 0.045247,
+      "adventure": 0.046766,
+      "culture": 0.045676,
+      "relax": 0.010328,
+      "photo": 0.017626
+    },
+    {
+      "place": "Cửa khẩu Lao Bảo",
+      "province": "Quảng Trị",
+      "beach": 0.012541,
+      "history": 0.034014,
+      "food": 0.038171,
+      "nature": 0.044228,
+      "adventure": 0.027213,
+      "culture": 0.019251,
+      "relax": 0.032252,
+      "photo": 0.032471
+    },
+    {
+      "place": "Bản Vân Kiều",
+      "province": "Quảng Trị",
+      "beach": 0.001063,
+      "history": 0.0378,
+      "food": 0.034281,
+      "nature": 0.031135,
+      "adventure": 0.03263,
+      "culture": 0.118051,
+      "relax": 0.018847,
+      "photo": 0.0248
+    },
+    {
+      "place": "Đại Nội Huế",
+      "province": "Huế",
+      "beach": 0.012814,
+      "history": 0.053168,
+      "food": 0.046422,
+      "nature": 0.022481,
+      "adventure": 0.006482,
+      "culture": 0.089392,
+      "relax": 0.033704,
+      "photo": 0.039023
+    },
+    {
+      "place": "Lăng Cô",
+      "province": "Huế",
+      "beach": 0.141041,
+      "history": 0.020959,
+      "food": 0.034822,
+      "nature": 0.048269,
+      "adventure": 0.03514,
+      "culture": 0.011144,
+      "relax": 0.072603,
+      "photo": 0.044652
+    },
+    {
+      "place": "Lăng Tự Đức",
+      "province": "Huế",
+      "beach": 0.009255,
+      "history": 0.063496,
+      "food": 0.017834,
+      "nature": 0.051536,
+      "adventure": 0.008921,
+      "culture": 0.062293,
+      "relax": 0.02876,
+      "photo": 0.045356
+    },
+    {
+      "place": "Lăng Minh Mạng",
+      "province": "Huế",
+      "beach": 0.012842,
+      "history": 0.067874,
+      "food": 0.002417,
+      "nature": 0.031977,
+      "adventure": 0.019212,
+      "culture": 0.039568,
+      "relax": 0.051217,
+      "photo": 0.059675
+    },
+    {
+      "place": "Sông Hương",
+      "province": "Huế",
+      "beach": 0.037273,
+      "history": 0.046285,
+      "food": 0.049457,
+      "nature": 0.033465,
+      "adventure": 0.007961,
+      "culture": 0.046392,
+      "relax": 0.022388,
+      "photo": 0.047559
+    },
+    {
+      "place": "Chợ Đông Ba",
+      "province": "Huế",
+      "beach": 0.003405,
+      "history": 0.027955,
+      "food": 0.117505,
+      "nature": 0.008548,
+      "adventure": 0.011709,
+      "culture": 0.019065,
+      "relax": 0.04689,
+      "photo": 0.020188
+    },
+    {
+      "place": "Núi Ngự Bình",
+      "province": "Huế",
+      "beach": 0.00252,
+      "history": 0.055283,
+      "food": 0.013637,
+      "nature": 0.033363,
+      "adventure": 0.02479,
+      "culture": 0.011545,
+      "relax": 0.062067,
+      "photo": 0.036162
+    },
+    {
+      "place": "Đồi Vọng Cảnh",
+      "province": "Huế",
+      "beach": 0.003876,
+      "history": 0.045775,
+      "food": 0.00845,
+      "nature": 0.034285,
+      "adventure": 0.033995,
+      "culture": 0.003091,
+      "relax": 0.053424,
+      "photo": 0.038588
+    },
+    {
+      "place": "Làng nón Phú Cam",
+      "province": "Huế",
+      "beach": 0.008503,
+      "history": 0.022806,
+      "food": 0.034632,
+      "nature": 0.001699,
+      "adventure": 0.013178,
+      "culture": 0.092695,
+      "relax": 0.034307,
+      "photo": 0.041147
+    },
+    {
+      "place": "Làng hương Thủy Xuân",
+      "province": "Huế",
+      "beach": 0.011314,
+      "history": 0.008723,
+      "food": 0.039057,
+      "nature": 0.019838,
+      "adventure": 0.003054,
+      "culture": 0.118069,
+      "relax": 0.021909,
+      "photo": 0.064816
+    },
+    {
+      "place": "Nhà Vườn An Hiên",
+      "province": "Huế",
+      "beach": 0.008963,
+      "history": 0.015637,
+      "food": 0.0175,
+      "nature": 0.042481,
+      "adventure": 0.01593,
+      "culture": 0.05404,
+      "relax": 0.045581,
+      "photo": 0.045655
+    },
+    {
+      "place": "Chùa Thiên Mụ",
+      "province": "Huế",
+      "beach": 0.018627,
+      "history": 0.036255,
+      "food": 0.014518,
+      "nature": 0.02802,
+      "adventure": 0.019315,
+      "culture": 0.047755,
+      "relax": 0.035079,
+      "photo": 0.032709
+    },
+    {
+      "place": "Đầm Chuồn",
+      "province": "Huế",
+      "beach": 0.107816,
+      "history": 0.006465,
+      "food": 0.060288,
+      "nature": 0.070827,
+      "adventure": 0.029348,
+      "culture": 0.048786,
+      "relax": 0.026476,
+      "photo": 0.057887
+    },
+    {
+      "place": "Vườn Quốc gia Bạch Mã",
+      "province": "Huế",
+      "beach": 0.03217,
+      "history": 0.019513,
+      "food": 0.009476,
+      "nature": 0.132952,
+      "adventure": 0.051172,
+      "culture": 0.011317,
+      "relax": 0.057286,
+      "photo": 0.026644
+    }
+  ]
+}
