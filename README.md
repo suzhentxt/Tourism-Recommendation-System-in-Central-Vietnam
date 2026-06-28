@@ -2,7 +2,7 @@
 
 Demo UI for the SEAS Project 2026 tourism recommendation system in Central Vietnam.
 
-The app reads `data/destinations.json`, converted from `Central_Vietnam_Tourism_Final_Dataset.xlsx`, and ranks 38 destinations across Quảng Bình, Quảng Trị, and Huế.
+The app reads `data/destinations.json` and ranks 38 destinations across Quảng Bình, Quảng Trị, and Huế.
 
 ## What It Does
 
@@ -24,14 +24,38 @@ Open:
 http://localhost:8000
 ```
 
+## Repository Structure
+
+```text
+.
+├── index.html
+├── assets/
+│   ├── css/styles.css
+│   └── js/app.js
+├── data/
+│   └── destinations.json
+├── research/
+│   └── stage0/
+└── notebooks/
+```
+
 ## Project Files
 
 - `index.html` - app layout.
-- `styles.css` - responsive UI styling.
-- `app.js` - recommendation, clustering, routing, and rendering logic.
-- `data/destinations.json` - browser-ready dataset generated from the Excel workbook.
-- `Central_Vietnam_Tourism_Final_Dataset.xlsx` - source dataset.
-- `SEAS Project 2026.docx` and `Project Proposal_Central Vietnam Travel Recommendation System.pdf` - project documentation.
+- `assets/css/styles.css` - responsive UI styling.
+- `assets/js/app.js` - recommendation, clustering, routing, and rendering logic.
+- `data/destinations.json` - browser-ready destination dataset.
+- `research/stage0/` - TF-IDF scoring pipeline inputs, script, and outputs.
+- `notebooks/` - exploratory and completed notebooks.
+
+## Research Pipeline
+
+To rerun the Stage 0 TF-IDF scoring pipeline:
+
+```bash
+python3 -m pip install -r research/stage0/requirements.txt
+python3 research/stage0/run_stage0_tfidf.py
+```
 
 ## GitHub Pages
 

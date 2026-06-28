@@ -8,8 +8,8 @@ Inputs:
   - stage0_anchors.csv       columns: feature, anchor_text
 
 Outputs:
-  - stage0_tfidf_scores_rerun.csv  normalized [0,1] semantic scores
-  - stage0_raw_cosine_rerun.csv    raw cosine similarity values
+  - stage0_tfidf_scores.csv  normalized [0,1] semantic scores
+  - stage0_raw_cosine.csv    raw cosine similarity values
 """
 
 import csv
@@ -17,15 +17,22 @@ import re
 from pathlib import Path
 
 import numpy as np
-from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics.pairwise import cosine_similarity
+
+try:
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    from sklearn.metrics.pairwise import cosine_similarity
+except ModuleNotFoundError as exc:
+    raise SystemExit(
+        "Missing Stage 0 dependency. Install with: "
+        "python3 -m pip install -r research/stage0/requirements.txt"
+    ) from exc
 
 
 BASE_DIR = Path(__file__).resolve().parent
 DESCRIPTIONS_CSV = BASE_DIR / "stage0_descriptions.csv"
 ANCHORS_CSV = BASE_DIR / "stage0_anchors.csv"
-SCORES_OUT = BASE_DIR / "stage0_tfidf_scores_rerun.csv"
-RAW_OUT = BASE_DIR / "stage0_raw_cosine_rerun.csv"
+SCORES_OUT = BASE_DIR / "stage0_tfidf_scores.csv"
+RAW_OUT = BASE_DIR / "stage0_raw_cosine.csv"
 
 WORD_RE = re.compile(r"\b[\wÀ-ỹà-ỹĐđ]+\b", re.UNICODE)
 
