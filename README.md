@@ -31,7 +31,13 @@ http://localhost:8000
 ├── index.html
 ├── assets/
 │   ├── css/styles.css
-│   └── js/app.js
+│   └── js/
+│       ├── app.js
+│       ├── constants.js
+│       ├── itinerary.js
+│       ├── recommendation.js
+│       ├── render.js
+│       └── utils.js
 ├── data/
 │   └── destinations.json
 ├── research/
@@ -43,7 +49,11 @@ http://localhost:8000
 
 - `index.html` - app layout.
 - `assets/css/styles.css` - responsive UI styling.
-- `assets/js/app.js` - recommendation, clustering, routing, and rendering logic.
+- `assets/js/app.js` - app initialization, state, and event flow.
+- `assets/js/recommendation.js` - cosine ranking and destination feature helpers.
+- `assets/js/itinerary.js` - K-Means day grouping and nearest-neighbor routing.
+- `assets/js/render.js` - DOM rendering for results, itinerary, and map.
+- `assets/js/constants.js` and `assets/js/utils.js` - shared configuration and helpers.
 - `data/destinations.json` - browser-ready destination dataset.
 - `research/stage0/` - TF-IDF scoring pipeline inputs, script, and outputs.
 - `notebooks/` - exploratory and completed notebooks.
