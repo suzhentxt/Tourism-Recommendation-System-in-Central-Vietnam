@@ -1,0 +1,26 @@
+﻿profile,rank,place,province,cosine_score,month_match
+beach_lover,1,Lăng Cô,Huế,0.9673,match
+beach_lover,2,Biển Cửa Việt,Quảng Trị,0.9536,match
+beach_lover,3,Đầm Chuồn,Huế,0.939,match
+beach_lover,4,Biển Nhật Lệ,Quảng Bình,0.9381,match
+beach_lover,5,Vũng Chùa - Đảo Yến,Quảng Bình,0.9112,match
+history_buff,1,Đại Nội Huế,Huế,0.9308,match
+history_buff,2,Lăng Tự Đức,Huế,0.924,match
+history_buff,3,Lăng Minh Mạng,Huế,0.904,match
+history_buff,4,Làng nón Phú Cam,Huế,0.8933,match
+history_buff,5,Thánh địa La Vang,Quảng Trị,0.8907,match
+adventure_seeker,1,Hang Sơn Đoòng,Quảng Bình,0.8824,match
+adventure_seeker,2,Hang Va,Quảng Bình,0.8657,match
+adventure_seeker,3,Phong Nha,Quảng Bình,0.8551,match
+adventure_seeker,4,Mũi Trèo,Quảng Trị,0.8437,match
+adventure_seeker,5,"Núi Talung, núi Klu",Quảng Trị,0.8308,match
+family_trip,1,Lăng Cô,Huế,0.9524,match
+family_trip,2,Biển Cửa Việt,Quảng Trị,0.9484,match
+family_trip,3,Biển Nhật Lệ,Quảng Bình,0.9458,match
+family_trip,4,Đầm Chuồn,Huế,0.9377,match
+family_trip,5,Vũng Chùa - Đảo Yến,Quảng Bình,0.9345,match
+backpacker,1,Đầm Chuồn,Huế,0.9199,match
+backpacker,2,Cửa khẩu Lao Bảo,Quảng Trị,0.913,match
+backpacker,3,Phong Nha,Quảng Bình,0.9063,match
+backpacker,4,Sông Đakrông,Quảng Trị,0.9033,match
+backpacker,5,Chợ Đông Hà,Quảng Trị,0.8997,match

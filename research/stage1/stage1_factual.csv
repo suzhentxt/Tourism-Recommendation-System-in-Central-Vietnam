@@ -1,0 +1,39 @@
+place,province,budget,family,access,crowd,best_months
+Phong Nha,Quảng Bình,0.7,0.7,0.7,0.6,mar-apr-may-jun-jul-aug
+Hang Sơn Đoòng,Quảng Bình,0.0,0.0,0.0,0.1,feb-mar-apr-may-jun-jul-aug
+Hang Va,Quảng Bình,0.2,0.1,0.1,0.1,mar-apr-may-jun-jul
+Biển Nhật Lệ,Quảng Bình,0.8,0.9,1.0,0.7,apr-may-jun-jul-aug
+Cồn cát Quang Phú,Quảng Bình,1.0,0.8,0.9,0.5,jan-feb-mar-apr-may-jun
+Vũng Chùa - Đảo Yến,Quảng Bình,0.8,1.0,0.8,0.6,all-year
+Quảng Bình Quan,Quảng Bình,1.0,0.8,1.0,0.5,all-year
+Tượng đài Mẹ Suốt,Quảng Bình,1.0,0.9,1.0,0.6,all-year
+Đền thờ Liễu Hạnh,Quảng Bình,0.9,0.9,0.8,0.5,jan-feb-mar
+Mũi Trèo,Quảng Trị,1.0,0.3,0.2,0.2,mar-apr-may-jun-jul
+Thánh địa La Vang,Quảng Trị,0.9,1.0,0.9,0.7,all-year
+Sông Đakrông,Quảng Trị,1.0,0.6,0.5,0.3,mar-apr-may-jun
+"Núi Talung, núi Klu",Quảng Trị,1.0,0.4,0.3,0.2,mar-apr-may-jun
+Thành cổ Quảng Trị,Quảng Trị,1.0,0.7,1.0,0.6,all-year
+Địa đạo Vịnh Mốc,Quảng Trị,0.9,0.6,0.7,0.4,all-year
+Làng cổ Bích La,Quảng Trị,0.9,0.8,0.7,0.3,jan-feb
+Đảo Cồn Cỏ,Quảng Trị,0.6,0.6,0.2,0.2,apr-may-jun-jul-aug
+Chợ phiên Cam Lộ,Quảng Trị,1.0,0.8,0.8,0.8,all-year
+Nghĩa trang Trường Sơn,Quảng Trị,1.0,0.9,0.8,0.6,all-year
+Biển Cửa Việt,Quảng Trị,0.8,1.0,0.9,0.7,apr-may-jun-jul-aug
+Chợ Đông Hà,Quảng Trị,1.0,0.8,1.0,0.9,all-year
+Khe Sanh,Quảng Trị,0.8,0.7,0.6,0.4,jan-feb-mar-apr
+Cửa khẩu Lao Bảo,Quảng Trị,0.8,0.6,0.7,0.7,all-year
+Bản Vân Kiều,Quảng Trị,0.9,0.5,0.3,0.2,mar-apr-may-jun
+Đại Nội Huế,Huế,0.6,0.8,1.0,0.8,jan-feb-mar-apr
+Lăng Cô,Huế,0.7,0.9,0.8,0.5,apr-may-jun-jul-aug
+Lăng Tự Đức,Huế,0.7,0.8,0.9,0.6,jan-feb-mar-apr
+Lăng Minh Mạng,Huế,0.7,0.8,0.8,0.6,jan-feb-mar-apr
+Sông Hương,Huế,0.9,1.0,1.0,0.7,all-year
+Chợ Đông Ba,Huế,1.0,0.8,1.0,1.0,all-year
+Núi Ngự Bình,Huế,1.0,0.7,0.8,0.3,all-year
+Đồi Vọng Cảnh,Huế,1.0,0.9,0.9,0.4,all-year
+Làng nón Phú Cam,Huế,0.9,0.8,0.9,0.4,all-year
+Làng hương Thủy Xuân,Huế,1.0,0.9,1.0,0.8,all-year
+Nhà Vườn An Hiên,Huế,0.8,0.8,0.9,0.4,all-year
+Chùa Thiên Mụ,Huế,0.9,0.8,1.0,0.8,all-year
+Đầm Chuồn,Huế,0.8,0.8,0.8,0.4,mar-apr-may-jun-jul-aug
+Vườn Quốc gia Bạch Mã,Huế,0.7,0.5,0.5,0.3,mar-apr-may-jun-jul-aug

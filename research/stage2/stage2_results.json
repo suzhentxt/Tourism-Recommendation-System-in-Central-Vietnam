@@ -1,0 +1,187 @@
+[
+  {
+    "profile": "beach_lover",
+    "travel_month": "jun",
+    "top_k": 5,
+    "results": [
+      {
+        "place": "Lăng Cô",
+        "province": "Huế",
+        "score": 0.9673,
+        "month_score": 1.0
+      },
+      {
+        "place": "Biển Cửa Việt",
+        "province": "Quảng Trị",
+        "score": 0.9536,
+        "month_score": 1.0
+      },
+      {
+        "place": "Đầm Chuồn",
+        "province": "Huế",
+        "score": 0.939,
+        "month_score": 1.0
+      },
+      {
+        "place": "Biển Nhật Lệ",
+        "province": "Quảng Bình",
+        "score": 0.9381,
+        "month_score": 1.0
+      },
+      {
+        "place": "Vũng Chùa - Đảo Yến",
+        "province": "Quảng Bình",
+        "score": 0.9112,
+        "month_score": 1.0
+      }
+    ]
+  },
+  {
+    "profile": "history_buff",
+    "travel_month": "apr",
+    "top_k": 5,
+    "results": [
+      {
+        "place": "Đại Nội Huế",
+        "province": "Huế",
+        "score": 0.9308,
+        "month_score": 1.0
+      },
+      {
+        "place": "Lăng Tự Đức",
+        "province": "Huế",
+        "score": 0.924,
+        "month_score": 1.0
+      },
+      {
+        "place": "Lăng Minh Mạng",
+        "province": "Huế",
+        "score": 0.904,
+        "month_score": 1.0
+      },
+      {
+        "place": "Làng nón Phú Cam",
+        "province": "Huế",
+        "score": 0.8933,
+        "month_score": 1.0
+      },
+      {
+        "place": "Thánh địa La Vang",
+        "province": "Quảng Trị",
+        "score": 0.8907,
+        "month_score": 1.0
+      }
+    ]
+  },
+  {
+    "profile": "adventure_seeker",
+    "travel_month": "apr",
+    "top_k": 5,
+    "results": [
+      {
+        "place": "Hang Sơn Đoòng",
+        "province": "Quảng Bình",
+        "score": 0.8824,
+        "month_score": 1.0
+      },
+      {
+        "place": "Hang Va",
+        "province": "Quảng Bình",
+        "score": 0.8657,
+        "month_score": 1.0
+      },
+      {
+        "place": "Phong Nha",
+        "province": "Quảng Bình",
+        "score": 0.8551,
+        "month_score": 1.0
+      },
+      {
+        "place": "Mũi Trèo",
+        "province": "Quảng Trị",
+        "score": 0.8437,
+        "month_score": 1.0
+      },
+      {
+        "place": "Núi Talung, núi Klu",
+        "province": "Quảng Trị",
+        "score": 0.8308,
+        "month_score": 1.0
+      }
+    ]
+  },
+  {
+    "profile": "family_trip",
+    "travel_month": "jun",
+    "top_k": 5,
+    "results": [
+      {
+        "place": "Lăng Cô",
+        "province": "Huế",
+        "score": 0.9524,
+        "month_score": 1.0
+      },
+      {
+        "place": "Biển Cửa Việt",
+        "province": "Quảng Trị",
+        "score": 0.9484,
+        "month_score": 1.0
+      },
+      {
+        "place": "Biển Nhật Lệ",
+        "province": "Quảng Bình",
+        "score": 0.9458,
+        "month_score": 1.0
+      },
+      {
+        "place": "Đầm Chuồn",
+        "province": "Huế",
+        "score": 0.9377,
+        "month_score": 1.0
+      },
+      {
+        "place": "Vũng Chùa - Đảo Yến",
+        "province": "Quảng Bình",
+        "score": 0.9345,
+        "month_score": 1.0
+      }
+    ]
+  },
+  {
+    "profile": "backpacker",
+    "travel_month": "mar",
+    "top_k": 5,
+    "results": [
+      {
+        "place": "Đầm Chuồn",
+        "province": "Huế",
+        "score": 0.9199,
+        "month_score": 1.0
+      },
+      {
+        "place": "Cửa khẩu Lao Bảo",
+        "province": "Quảng Trị",
+        "score": 0.913,
+        "month_score": 1.0
+      },
+      {
+        "place": "Phong Nha",
+        "province": "Quảng Bình",
+        "score": 0.9063,
+        "month_score": 1.0
+      },
+      {
+        "place": "Sông Đakrông",
+        "province": "Quảng Trị",
+        "score": 0.9033,
+        "month_score": 1.0
+      },
+      {
+        "place": "Chợ Đông Hà",
+        "province": "Quảng Trị",
+        "score": 0.8997,
+        "month_score": 1.0
+      }
+    ]
+  }
+]
