@@ -1,0 +1,338 @@
+[
+  {
+    "profile": "beach_lover",
+    "n_days": 2,
+    "itinerary": [
+      {
+        "day": 1,
+        "stops": [
+          {
+            "name": "Lăng Cô",
+            "province": "Huế",
+            "lat": 16.2167,
+            "lng": 108.0833,
+            "cosine_score": 0.9673,
+            "month_match": "match"
+          },
+          {
+            "name": "Đầm Chuồn",
+            "province": "Huế",
+            "lat": 16.55,
+            "lng": 107.68,
+            "cosine_score": 0.939,
+            "month_match": "match"
+          },
+          {
+            "name": "Biển Cửa Việt",
+            "province": "Quảng Trị",
+            "lat": 16.9667,
+            "lng": 107.1667,
+            "cosine_score": 0.9536,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          56.8,
+          71.7
+        ],
+        "total_km": 128.4
+      },
+      {
+        "day": 2,
+        "stops": [
+          {
+            "name": "Biển Nhật Lệ",
+            "province": "Quảng Bình",
+            "lat": 17.4833,
+            "lng": 106.5975,
+            "cosine_score": 0.9381,
+            "month_match": "match"
+          },
+          {
+            "name": "Vũng Chùa - Đảo Yến",
+            "province": "Quảng Bình",
+            "lat": 18.065,
+            "lng": 106.32,
+            "cosine_score": 0.9112,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          71.0
+        ],
+        "total_km": 71.0
+      }
+    ]
+  },
+  {
+    "profile": "history_buff",
+    "n_days": 3,
+    "itinerary": [
+      {
+        "day": 1,
+        "stops": [
+          {
+            "name": "Đại Nội Huế",
+            "province": "Huế",
+            "lat": 16.4698,
+            "lng": 107.5781,
+            "cosine_score": 0.9308,
+            "month_match": "match"
+          },
+          {
+            "name": "Làng nón Phú Cam",
+            "province": "Huế",
+            "lat": 16.445,
+            "lng": 107.56,
+            "cosine_score": 0.8933,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          3.4
+        ],
+        "total_km": 3.4
+      },
+      {
+        "day": 2,
+        "stops": [
+          {
+            "name": "Thánh địa La Vang",
+            "province": "Quảng Trị",
+            "lat": 16.7556,
+            "lng": 107.1028,
+            "cosine_score": 0.8907,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [],
+        "total_km": 0.0
+      },
+      {
+        "day": 3,
+        "stops": [
+          {
+            "name": "Lăng Tự Đức",
+            "province": "Huế",
+            "lat": 16.4572,
+            "lng": 107.5394,
+            "cosine_score": 0.924,
+            "month_match": "match"
+          },
+          {
+            "name": "Lăng Minh Mạng",
+            "province": "Huế",
+            "lat": 16.4467,
+            "lng": 107.5253,
+            "cosine_score": 0.904,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          1.9
+        ],
+        "total_km": 1.9
+      }
+    ]
+  },
+  {
+    "profile": "adventure_seeker",
+    "n_days": 2,
+    "itinerary": [
+      {
+        "day": 1,
+        "stops": [
+          {
+            "name": "Hang Sơn Đoòng",
+            "province": "Quảng Bình",
+            "lat": 17.5441,
+            "lng": 106.1664,
+            "cosine_score": 0.8824,
+            "month_match": "match"
+          },
+          {
+            "name": "Hang Va",
+            "province": "Quảng Bình",
+            "lat": 17.55,
+            "lng": 106.18,
+            "cosine_score": 0.8657,
+            "month_match": "match"
+          },
+          {
+            "name": "Phong Nha",
+            "province": "Quảng Bình",
+            "lat": 17.5794,
+            "lng": 106.2839,
+            "cosine_score": 0.8551,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          1.6,
+          11.5
+        ],
+        "total_km": 13.1
+      },
+      {
+        "day": 2,
+        "stops": [
+          {
+            "name": "Mũi Trèo",
+            "province": "Quảng Trị",
+            "lat": 17.1,
+            "lng": 107.02,
+            "cosine_score": 0.8437,
+            "month_match": "match"
+          },
+          {
+            "name": "Núi Talung, núi Klu",
+            "province": "Quảng Trị",
+            "lat": 16.6,
+            "lng": 106.85,
+            "cosine_score": 0.8308,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          58.5
+        ],
+        "total_km": 58.5
+      }
+    ]
+  },
+  {
+    "profile": "family_trip",
+    "n_days": 2,
+    "itinerary": [
+      {
+        "day": 1,
+        "stops": [
+          {
+            "name": "Lăng Cô",
+            "province": "Huế",
+            "lat": 16.2167,
+            "lng": 108.0833,
+            "cosine_score": 0.9524,
+            "month_match": "match"
+          },
+          {
+            "name": "Đầm Chuồn",
+            "province": "Huế",
+            "lat": 16.55,
+            "lng": 107.68,
+            "cosine_score": 0.9377,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          56.8
+        ],
+        "total_km": 56.8
+      },
+      {
+        "day": 2,
+        "stops": [
+          {
+            "name": "Biển Cửa Việt",
+            "province": "Quảng Trị",
+            "lat": 16.9667,
+            "lng": 107.1667,
+            "cosine_score": 0.9484,
+            "month_match": "match"
+          },
+          {
+            "name": "Biển Nhật Lệ",
+            "province": "Quảng Bình",
+            "lat": 17.4833,
+            "lng": 106.5975,
+            "cosine_score": 0.9458,
+            "month_match": "match"
+          },
+          {
+            "name": "Vũng Chùa - Đảo Yến",
+            "province": "Quảng Bình",
+            "lat": 18.065,
+            "lng": 106.32,
+            "cosine_score": 0.9345,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          83.4,
+          71.0
+        ],
+        "total_km": 154.4
+      }
+    ]
+  },
+  {
+    "profile": "backpacker",
+    "n_days": 3,
+    "itinerary": [
+      {
+        "day": 1,
+        "stops": [
+          {
+            "name": "Đầm Chuồn",
+            "province": "Huế",
+            "lat": 16.55,
+            "lng": 107.68,
+            "cosine_score": 0.9199,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [],
+        "total_km": 0.0
+      },
+      {
+        "day": 2,
+        "stops": [
+          {
+            "name": "Phong Nha",
+            "province": "Quảng Bình",
+            "lat": 17.5794,
+            "lng": 106.2839,
+            "cosine_score": 0.9063,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [],
+        "total_km": 0.0
+      },
+      {
+        "day": 3,
+        "stops": [
+          {
+            "name": "Cửa khẩu Lao Bảo",
+            "province": "Quảng Trị",
+            "lat": 16.6325,
+            "lng": 106.5906,
+            "cosine_score": 0.913,
+            "month_match": "match"
+          },
+          {
+            "name": "Sông Đakrông",
+            "province": "Quảng Trị",
+            "lat": 16.5833,
+            "lng": 106.9167,
+            "cosine_score": 0.9033,
+            "month_match": "match"
+          },
+          {
+            "name": "Chợ Đông Hà",
+            "province": "Quảng Trị",
+            "lat": 16.8183,
+            "lng": 107.1028,
+            "cosine_score": 0.8997,
+            "month_match": "match"
+          }
+        ],
+        "legs_km": [
+          35.2,
+          32.8
+        ],
+        "total_km": 68.0
+      }
+    ]
+  }
+]
