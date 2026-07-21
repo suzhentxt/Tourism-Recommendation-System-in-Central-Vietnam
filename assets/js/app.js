@@ -1,13 +1,17 @@
 import { FEATURES, PRESETS, MONTHS } from "./constants.js";
 import { DATA } from "./data.js";
 import { cosine } from "./recommendation.js";
-import { showResults } from "./render.js";
+import { buildItinerary } from "./itinerary.js";
+import { renderItinerary, renderMap, showResults } from "./render.js";
 import { clamp } from "./utils.js";
 
-// Ba biến trạng thái toàn app.
+// Trạng thái toàn app.
 const values = {};
 let selectedMonths = new Set();
 let topK = 10;
+let selectedIds = new Set();
+let hasManualSelection = false;
+let lastRanked = [];
 
 const els = {
   presets: document.querySelector("#presets"),
@@ -20,6 +24,12 @@ const els = {
   results: document.querySelector("#results"),
   resultsCount: document.querySelector("#resultsCount"),
   resultsList: document.querySelector("#resultsList"),
+  tripPlan: document.querySelector("#tripPlan"),
+  dayCount: document.querySelector("#dayCount"),
+  tripMeta: document.querySelector("#tripMeta"),
+  mapSvg: document.querySelector("#mapSvg"),
+  mapMeta: document.querySelector("#mapMeta"),
+  itinerary: document.querySelector("#itinerary"),
 };
 
 function buildSliders() {
@@ -98,7 +108,6 @@ function setTopK(value) {
   els.topKPreview.textContent = `Sẽ hiển thị ${topK} điểm đến tốt nhất`;
 }
 
-// Lọc theo tháng: rỗng → pass; all-year → pass; ngược lại OR intersection.
 function monthMatch(place) {
   if (selectedMonths.size === 0) return true;
   if (place.months === "all-year") return true;
@@ -109,14 +118,49 @@ function monthMatch(place) {
   return false;
 }
 
-// Core: filter → cosine → sort → slice(topK) → render.
+// Core: filter → cosine → sort → slice(topK) → render cards + itinerary + map.
 function recommend() {
-  const scored = DATA
+  lastRanked = DATA
+    .map((place, index) => ({ ...place, id: String(index), score: cosine(values, place) }))
     .filter(monthMatch)
-    .map((place) => ({ ...place, score: cosine(values, place) }))
-    .sort((a, b) => b.score - a.score)
-    .slice(0, topK);
-  showResults(els, scored, topK, values);
+    .sort((a, b) => b.score - a.score);
+
+  const visible = lastRanked.slice(0, topK);
+  if (!hasManualSelection) {
+    const auto = Math.min(visible.length, Math.max(4, Math.min(topK, 8)));
+    selectedIds = new Set(visible.slice(0, auto).map((place) => place.id));
+  }
+
+  showResults(els, visible, topK, values, selectedIds, onPickChange);
+  renderTripPlan();
+  els.tripPlan.classList.add("visible");
+}
+
+// Vẽ lại itinerary + map từ selection hiện tại (không re-run cosine).
+function renderTripPlan() {
+  const selected = lastRanked.filter((place) => selectedIds.has(place.id));
+  const days = clamp(Number(els.dayCount.value) || 3, 1, Math.min(5, Math.max(1, selected.length)));
+  els.dayCount.value = days;
+  const plan = buildItinerary(selected, days);
+  const visible = lastRanked.slice(0, topK);
+  renderItinerary(els, plan, selected.length);
+  renderMap(els, DATA, visible, plan, selectedIds, onPointToggle);
+}
+
+function onPickChange(id, checked) {
+  hasManualSelection = true;
+  if (checked) selectedIds.add(id);
+  else selectedIds.delete(id);
+  renderTripPlan();
+}
+
+function onPointToggle(id) {
+  hasManualSelection = true;
+  if (selectedIds.has(id)) selectedIds.delete(id);
+  else selectedIds.add(id);
+  const checkbox = els.resultsList.querySelector(`input[data-id="${id}"]`);
+  if (checkbox) checkbox.checked = selectedIds.has(id);
+  renderTripPlan();
 }
 
 function reset() {
@@ -131,9 +175,16 @@ function reset() {
   els.months.querySelectorAll("button").forEach((btn) => btn.classList.remove("selected"));
   clearActivePreset();
   setTopK(10);
+  els.dayCount.value = 3;
+  selectedIds = new Set();
+  hasManualSelection = false;
+  lastRanked = [];
   els.results.classList.remove("visible");
+  els.tripPlan.classList.remove("visible");
   els.resultsList.innerHTML = "";
   els.resultsCount.textContent = "";
+  els.itinerary.innerHTML = "";
+  els.mapSvg.innerHTML = "";
 }
 
 function setActivePreset(name) {
@@ -160,6 +211,7 @@ function presetLabel(key) {
 
 function bindControls() {
   els.topK.addEventListener("input", () => setTopK(els.topK.value));
+  els.dayCount.addEventListener("input", () => renderTripPlan());
   els.findBtn.addEventListener("click", recommend);
   els.resetBtn.addEventListener("click", reset);
 }

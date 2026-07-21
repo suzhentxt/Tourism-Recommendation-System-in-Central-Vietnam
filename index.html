@@ -43,9 +43,37 @@
         </div>
       </aside>
 
-      <section id="results" class="results" aria-label="Ranked destinations">
-        <p id="resultsCount" class="results-count"></p>
-        <div id="resultsList" class="results-list"></div>
+      <section class="workspace">
+        <section id="results" class="results" aria-label="Ranked destinations">
+          <p id="resultsCount" class="results-count"></p>
+          <div id="resultsList" class="results-list"></div>
+        </section>
+
+        <section id="tripPlan" class="trip-plan" aria-label="Trip plan">
+          <div class="trip-plan__head">
+            <div>
+              <p class="eyebrow">Lịch trình</p>
+              <h2>Lên lịch theo ngày</h2>
+            </div>
+            <label class="field field--inline">
+              <span>Số ngày</span>
+              <input id="dayCount" type="number" min="1" max="5" value="3" />
+            </label>
+          </div>
+          <p id="tripMeta" class="trip-meta">Chọn điểm để lên lịch trình</p>
+
+          <div class="map-section">
+            <div class="section-heading">
+              <h3>Bản đồ</h3>
+              <p id="mapMeta">Quảng Bình · Quảng Trị · Huế</p>
+            </div>
+            <div class="map-wrap">
+              <svg id="mapSvg" viewBox="0 0 760 420" role="img" aria-label="Bản đồ điểm đến miền Trung"></svg>
+            </div>
+          </div>
+
+          <div id="itinerary" class="itinerary"></div>
+        </section>
       </section>
     </main>
 

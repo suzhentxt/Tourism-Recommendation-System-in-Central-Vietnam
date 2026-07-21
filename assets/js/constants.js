@@ -58,3 +58,6 @@ export const MONTHS = [
   { key: "nov", label: "T11" },
   { key: "dec", label: "T12" },
 ];
+
+// Màu cho từng ngày trong itinerary.
+export const DAY_COLORS = ["#23715b", "#d25d45", "#3f6f9c", "#c69b2f", "#7b5ea7"];

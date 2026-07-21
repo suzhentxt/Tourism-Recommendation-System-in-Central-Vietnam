@@ -423,6 +423,241 @@ input[type="number"] {
   color: var(--green);
 }
 
+/* ---------- Card pick toggle ---------- */
+.card__side {
+  display: grid;
+  justify-items: end;
+  gap: 8px;
+  min-width: 72px;
+}
+
+.pick-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.pick-toggle input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+
+/* ---------- Workspace + Trip plan ---------- */
+.workspace {
+  display: grid;
+  gap: 22px;
+}
+
+.trip-plan,
+.map-section {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.trip-plan {
+  display: none;
+  padding: 18px;
+}
+
+.trip-plan.visible {
+  display: block;
+}
+
+.trip-plan__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.trip-plan__head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.trip-meta {
+  margin: 8px 0 14px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.field--inline {
+  display: inline-grid;
+  grid-template-columns: auto 64px;
+  align-items: center;
+  gap: 8px;
+}
+
+.field--inline span {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.field--inline input {
+  min-height: 36px;
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* ---------- Map ---------- */
+.map-section {
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+}
+
+.section-heading h3 {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.section-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.map-wrap {
+  border-top: 1px solid var(--line);
+  background:
+    linear-gradient(90deg, rgba(35, 113, 91, 0.08) 1px, transparent 1px),
+    linear-gradient(rgba(35, 113, 91, 0.08) 1px, transparent 1px),
+    #fdfaf2;
+  background-size: 38px 38px;
+}
+
+#mapSvg {
+  display: block;
+  width: 100%;
+  height: min(48vw, 420px);
+  min-height: 320px;
+}
+
+.map-route {
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.8;
+}
+
+.map-point {
+  stroke: #fff;
+  stroke-width: 2.5;
+  cursor: pointer;
+  transition: r 0.15s;
+}
+
+.map-point:hover {
+  stroke: var(--coral);
+}
+
+.map-label {
+  fill: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+  paint-order: stroke;
+  stroke: #fffdf8;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.province-label {
+  fill: rgba(32, 35, 42, 0.34);
+  font-size: 28px;
+  font-weight: 900;
+}
+
+/* ---------- Itinerary day cards ---------- */
+.itinerary {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.day-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  box-shadow: 0 10px 30px rgba(49, 43, 35, 0.08);
+  padding: 14px;
+}
+
+.day-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.day-card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.day-distance {
+  color: var(--coral);
+  font-weight: 900;
+  font-size: 0.86rem;
+}
+
+.route-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.route-list li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+}
+
+.route-list li span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 900;
+}
+
+.route-list strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.route-list small {
+  color: var(--muted);
+}
+
 /* ---------- Animation ---------- */
 @keyframes fadeUp {
   from {
@@ -459,7 +694,8 @@ input[type="number"] {
   }
 
   .sliders,
-  .results-list {
+  .results-list,
+  .itinerary {
     grid-template-columns: 1fr;
   }
 
