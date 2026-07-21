@@ -3,111 +3,49 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Central Vietnam Travel Recommender</title>
+    <title>Khám Phá Miền Trung — Travel Recommendation</title>
     <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
   <body>
     <header class="topbar">
       <div>
         <p class="eyebrow">SEAS Project 2026</p>
-        <h1>Central Vietnam Travel Recommender</h1>
-      </div>
-      <div class="topbar__metrics" aria-label="Project stats">
-        <span><strong id="destinationCount">38</strong> destinations</span>
-        <span><strong>3</strong> provinces</span>
-        <span><strong>12</strong> preference signals</span>
+        <h1>Khám Phá Miền Trung</h1>
+        <p class="topbar__subtitle">38 điểm đến · Quảng Bình · Quảng Trị · Huế · Content-based Cosine Similarity</p>
       </div>
     </header>
 
     <main class="app-shell">
       <aside class="controls" aria-label="Preference controls">
         <section class="panel">
-          <div class="panel__header">
-            <h2>Travel profile</h2>
-            <select id="presetSelect" aria-label="Preset profile">
-              <option value="balanced">Balanced</option>
-              <option value="heritage">Heritage</option>
-              <option value="beach">Beach escape</option>
-              <option value="adventure">Adventure</option>
-              <option value="family">Family trip</option>
-              <option value="food">Food crawl</option>
-            </select>
-          </div>
-          <div id="sliders" class="sliders"></div>
+          <h2>Hồ sơ du lịch</h2>
+          <div id="presets" class="presets" aria-label="Preset profiles"></div>
+          <div id="sliders" class="sliders" aria-label="Preference sliders"></div>
         </section>
 
         <section class="panel">
-          <h2>Trip settings</h2>
-          <label class="field">
-            <span>Travel month</span>
-            <select id="monthSelect">
-              <option value="">Any month</option>
-              <option value="jan">January</option>
-              <option value="feb">February</option>
-              <option value="mar">March</option>
-              <option value="apr">April</option>
-              <option value="may">May</option>
-              <option value="jun">June</option>
-              <option value="jul">July</option>
-              <option value="aug">August</option>
-              <option value="sep">September</option>
-              <option value="oct">October</option>
-              <option value="nov">November</option>
-              <option value="dec">December</option>
-            </select>
-          </label>
-          <div class="split-fields">
-            <label class="field">
-              <span>Top results</span>
-              <input id="topCount" type="number" min="4" max="16" value="10" />
-            </label>
-            <label class="field">
-              <span>Days</span>
-              <input id="dayCount" type="number" min="1" max="5" value="3" />
-            </label>
+          <h2>Tháng đi</h2>
+          <p class="panel__hint">Chọn nhiều tháng — OR logic (chỉ cần 1 tháng khớp)</p>
+          <div id="months" class="months" aria-label="Travel months"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Số kết quả muốn xem</h2>
+          <div class="topk-row">
+            <input id="topK" type="number" min="1" max="38" step="1" value="10" aria-label="Top K" />
+            <p id="topKPreview" class="preview">Sẽ hiển thị 10 điểm đến tốt nhất</p>
           </div>
         </section>
+
+        <div class="cta-row">
+          <button id="findBtn" type="button" class="cta">Tìm điểm đến</button>
+          <button id="resetBtn" type="button" class="cta cta--ghost">Đặt lại</button>
+        </div>
       </aside>
 
-      <section class="workspace">
-        <section class="summary-band" aria-label="Recommendation summary">
-          <div>
-            <p class="eyebrow">Best current match</p>
-            <h2 id="bestMatch">Loading...</h2>
-          </div>
-          <div class="summary-band__score">
-            <span id="bestScore">--%</span>
-            <small>cosine match</small>
-          </div>
-        </section>
-
-        <section class="map-section">
-          <div class="section-heading">
-            <h2>Destination map</h2>
-            <p id="mapMeta">Quảng Bình · Quảng Trị · Huế</p>
-          </div>
-          <div class="map-wrap">
-            <svg id="mapSvg" viewBox="0 0 760 420" role="img" aria-label="Map of ranked Central Vietnam destinations"></svg>
-          </div>
-        </section>
-
-        <section class="content-grid">
-          <section>
-            <div class="section-heading">
-              <h2>Ranked destinations</h2>
-              <p id="resultMeta">Top matches</p>
-            </div>
-            <div id="results" class="results-list"></div>
-          </section>
-
-          <section>
-            <div class="section-heading">
-              <h2>Trip plan</h2>
-              <p id="tripMeta">Grouped by distance</p>
-            </div>
-            <div id="itinerary" class="itinerary"></div>
-          </section>
-        </section>
+      <section id="results" class="results" aria-label="Ranked destinations">
+        <p id="resultsCount" class="results-count"></p>
+        <div id="resultsList" class="results-list"></div>
       </section>
     </main>
 

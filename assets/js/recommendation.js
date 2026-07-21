@@ -1,54 +1,33 @@
-import { FEATURES, MONTH_NAMES } from "./constants.js";
+import { FEATURES } from "./constants.js";
 
-export function rankDestinations(destinations, preferences, month) {
-  return destinations
-    .map((destination, index) => ({
-      ...destination,
-      id: `${destination.Place}-${index}`,
-      score: cosineSimilarity(preferences, destination, month),
-      seasonScore: monthScore(destination["Best Month"], month),
-    }))
-    .sort((a, b) => b.score - a.score);
-}
-
-export function topFeatures(destination) {
-  return FEATURES.map(({ key, label }) => ({ label, value: Number(destination[key]) }))
-    .sort((a, b) => b.value - a.value)
-    .slice(0, 3);
-}
-
-export function normalizeMonthLabel(value) {
-  if (value === "all-year") return "All year";
-  return String(value || "")
-    .split("-")
-    .map((month) => MONTH_NAMES[month] || month)
-    .join(", ");
-}
-
-function cosineSimilarity(user, destination, month) {
-  const destVector = FEATURES.map(({ key }) => Number(destination[key]));
-  const userVector = [...user];
-
-  if (month) {
-    userVector.push(1);
-    destVector.push(monthScore(destination["Best Month"], month));
-  }
-
+// Cosine similarity giữa user vector (values) và destination vector trong ℝ¹².
+// sim = (U·D) / (‖U‖ × ‖D‖). Trả về float [0,1]; guard chia 0.
+export function cosine(values, place) {
   let dot = 0;
-  let userNorm = 0;
-  let destNorm = 0;
-  for (let i = 0; i < userVector.length; i += 1) {
-    dot += userVector[i] * destVector[i];
-    userNorm += userVector[i] ** 2;
-    destNorm += destVector[i] ** 2;
+  let nu = 0;
+  let nv = 0;
+  for (const { key } of FEATURES) {
+    const u = Number(values[key]);
+    const v = Number(place[key]);
+    dot += u * v;
+    nu += u * u;
+    nv += v * v;
   }
-  if (!userNorm || !destNorm) return 0;
-  return dot / (Math.sqrt(userNorm) * Math.sqrt(destNorm));
+  if (!nu || !nv) return 0;
+  return dot / (Math.sqrt(nu) * Math.sqrt(nv));
 }
 
-function monthScore(bestMonth, month) {
-  if (!month) return 0.5;
-  const value = String(bestMonth || "").toLowerCase();
-  if (value === "all-year") return 1;
-  return value.split("-").includes(month) ? 1 : 0;
+// Lọc feature bars cho card: score >= 0.6, sort giảm dần, lấy top 6.
+// Đánh dấu 'high' khi cả user pref >= 0.6 lẫn place score >= 0.6.
+export function topBars(place, values) {
+  return FEATURES
+    .map(({ key, label, emoji }) => ({
+      label,
+      emoji,
+      value: Number(place[key]),
+      high: Number(values[key]) >= 0.6 && Number(place[key]) >= 0.6,
+    }))
+    .filter((item) => item.value >= 0.6)
+    .sort((a, b) => b.value - a.value)
+    .slice(0, 6);
 }
