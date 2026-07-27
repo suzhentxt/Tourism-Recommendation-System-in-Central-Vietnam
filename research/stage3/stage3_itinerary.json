@@ -21,7 +21,16 @@
             "lng": 107.68,
             "cosine_score": 0.939,
             "month_match": "match"
-          },
+          }
+        ],
+        "legs_km": [
+          56.8
+        ],
+        "total_km": 56.8
+      },
+      {
+        "day": 2,
+        "stops": [
           {
             "name": "Biển Cửa Việt",
             "province": "Quảng Trị",
@@ -29,17 +38,7 @@
             "lng": 107.1667,
             "cosine_score": 0.9536,
             "month_match": "match"
-          }
-        ],
-        "legs_km": [
-          56.8,
-          71.7
-        ],
-        "total_km": 128.4
-      },
-      {
-        "day": 2,
-        "stops": [
+          },
           {
             "name": "Biển Nhật Lệ",
             "province": "Quảng Bình",
@@ -58,9 +57,10 @@
           }
         ],
         "legs_km": [
+          83.4,
           71.0
         ],
-        "total_km": 71.0
+        "total_km": 154.4
       }
     ]
   },
@@ -222,16 +222,7 @@
             "lng": 107.68,
             "cosine_score": 0.9377,
             "month_match": "match"
-          }
-        ],
-        "legs_km": [
-          56.8
-        ],
-        "total_km": 56.8
-      },
-      {
-        "day": 2,
-        "stops": [
+          },
           {
             "name": "Biển Cửa Việt",
             "province": "Quảng Trị",
@@ -239,7 +230,17 @@
             "lng": 107.1667,
             "cosine_score": 0.9484,
             "month_match": "match"
-          },
+          }
+        ],
+        "legs_km": [
+          56.8,
+          71.7
+        ],
+        "total_km": 128.4
+      },
+      {
+        "day": 2,
+        "stops": [
           {
             "name": "Biển Nhật Lệ",
             "province": "Quảng Bình",
@@ -258,10 +259,9 @@
           }
         ],
         "legs_km": [
-          83.4,
           71.0
         ],
-        "total_km": 154.4
+        "total_km": 71.0
       }
     ]
   },
